@@ -1,0 +1,2892 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mithun Manohar | Enterprise Technology Risk, Cyber Assurance &amp; AI Governance</title>
+  <meta name="description" content="Executive dossier of Mithun Manohar (CA, ACCA, CISA, CISSP, CISM, CCSP, AAIA, AAISM) — Enterprise Technology Risk &amp; Cybersecurity Assurance Leader with 10 years of experience across Fortune 50 Retail, Global Banking, and AI Governance." />
+
+  <!-- Open Graph / Social Sharing Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mithun Manohar | Enterprise Technology Risk, Cyber Assurance &amp; AI Governance" />
+  <meta property="og:description" content="Technology risk and cybersecurity assurance leader with 10 years of experience across Fortune 50 retail, global banking, and risk advisory, holding 8 global finance, security, and AI governance credentials." />
+  <meta property="og:image" content="./profile.jpg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            obsidian: {
+              950: '#050811',
+              900: '#0B1120',
+              850: '#0F172A',
+              800: '#111827',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* =========================================================================
+       1. ARCHITECTURAL BASE, DRIFTING GRID & READING PROGRESS BEAM
+       ========================================================================= */
+    @property --beam-angle {
+      syntax: '<angle>';
+      initial-value: 0deg;
+      inherits: false;
+    }
+
+    html {
+      scroll-padding-top: 5.5rem;
+    }
+
+    @keyframes gridDrift {
+      0% { background-position: 0px 0px; }
+      100% { background-position: 44px 44px; }
+    }
+
+    .bg-arch-grid {
+      background-image:
+        radial-gradient(rgba(56, 189, 248, 0.14) 1px, transparent 1px),
+        linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+      background-size: 44px 44px;
+      animation: gridDrift 28s linear infinite;
+    }
+    html:not(.dark) .bg-arch-grid {
+      background-image:
+        radial-gradient(rgba(15, 23, 42, 0.1) 1px, transparent 1px),
+        linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+    }
+
+    #reading-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2.5px;
+      width: 0%;
+      z-index: 60;
+      background: linear-gradient(90deg, #10B981, #38BDF8, #F59E0B);
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.8);
+      transition: width 0.08s linear;
+    }
+
+    /* =========================================================================
+       2. KINETIC HERO TYPOGRAPHY, AURORA & STAGGERED BADGE REVEALS
+       ========================================================================= */
+    @keyframes auroraBreathe {
+      0%, 100% { transform: translate(-50%, 0) scale(1); opacity: 0.65; }
+      50% { transform: translate(-50%, 12px) scale(1.08); opacity: 0.95; }
+    }
+    .animate-aurora {
+      animation: auroraBreathe 9s ease-in-out infinite;
+    }
+
+    @keyframes kineticMaskReveal {
+      0% { opacity: 0; transform: translateY(28px) skewY(2deg); filter: blur(6px); }
+      100% { opacity: 1; transform: translateY(0) skewY(0deg); filter: blur(0); }
+    }
+    .animate-kinetic-title {
+      animation: kineticMaskReveal 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes gradientSheen {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .animate-gradient-sheen {
+      background-size: 220% auto;
+      animation: gradientSheen 6s ease-in-out infinite;
+    }
+
+    @keyframes badgePop {
+      0% { opacity: 0; transform: translateY(10px) scale(0.92); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .cred-pill-anim {
+      opacity: 0;
+      animation: badgePop 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* =========================================================================
+       3. EXPANDED CIRCULAR ORBITAL PORTRAIT ANIMATIONS
+       ========================================================================= */
+    @keyframes orbitClockwise {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes orbitCounter {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes auraPulse {
+      0%, 100% { transform: scale(0.96); opacity: 0.65; }
+      50% { transform: scale(1.06); opacity: 1; }
+    }
+    .animate-orbit-cw {
+      animation: orbitClockwise 34s linear infinite;
+    }
+    .animate-orbit-ccw {
+      animation: orbitCounter 22s linear infinite;
+    }
+    .animate-rim-spin {
+      animation: orbitClockwise 8s linear infinite;
+    }
+    .animate-aura-pulse {
+      animation: auraPulse 6.5s ease-in-out infinite;
+    }
+
+    .portrait-tilt-wrap {
+      perspective: 1200px;
+    }
+    .portrait-tilt-inner {
+      transform-style: preserve-3d;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* =========================================================================
+       4. KINETIC HERO KPI BOXES: ROTATING LIGHT-BEAM BORDER + FLOATING WAVE
+       ========================================================================= */
+    @keyframes beamRotate {
+      to { --beam-angle: 360deg; }
+    }
+    @keyframes kpiFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes telemetryScan {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(250%); }
+    }
+
+    .kpi-kinetic-card {
+      position: relative;
+      border-radius: 1rem;
+      overflow: hidden;
+      animation: kpiFloat 5.6s ease-in-out infinite;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+    }
+    .kpi-kinetic-card:hover {
+      animation-play-state: paused;
+      transform: translateY(-6px) !important;
+      box-shadow: 0 18px 36px -12px var(--kpi-shadow, rgba(16, 185, 129, 0.35));
+    }
+
+    /* Luminous 1.5px Conic Border Beam Sweep */
+    .kpi-kinetic-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1.5px;
+      background: conic-gradient(
+        from var(--beam-angle),
+        transparent 0deg,
+        transparent 240deg,
+        var(--kpi-beam, #10B981) 315deg,
+        transparent 360deg
+      );
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+      animation: beamRotate 4.8s linear infinite;
+      z-index: 2;
+    }
+
+    .kpi-telemetry-bar::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, var(--kpi-beam, #10B981), transparent);
+      animation: telemetryScan 3.2s ease-in-out infinite;
+    }
+
+    /* =========================================================================
+       5. SPOTLIGHT GLASS CARDS, METALLIC SHEEN & 3D SCROLL REVEALS
+       ========================================================================= */
+    .spotlight-card {
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .spotlight-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      background: radial-gradient(
+        400px circle at var(--mx, 50%) var(--my, 50%),
+        var(--card-glow, rgba(16, 185, 129, 0.14)),
+        transparent 62%
+      );
+      z-index: 0;
+    }
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+    .spotlight-card > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Metallic Hover Sheen Sweep */
+    .sheen-card {
+      position: relative;
+      overflow: hidden;
+    }
+    .sheen-card .sheen-layer {
+      position: absolute;
+      inset: 0;
+      transform: translateX(-120%) skewX(-20deg);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.08), transparent);
+      transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+      pointer-events: none;
+      z-index: 2;
+    }
+    .sheen-card:hover .sheen-layer {
+      transform: translateX(140%) skewX(-20deg);
+    }
+
+    /* 3D Perspective Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: perspective(900px) translateY(26px) rotateX(4deg);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: perspective(900px) translateY(0) rotateX(0deg);
+    }
+
+    /* Smooth CSS Grid Accordion */
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.32s ease;
+      opacity: 0;
+    }
+    .accordion-content.open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+
+    /* Recruiter Lens Active Highlight — Contour-Matched Rounded Cert Glow (No Plain Rectangle) */
+    .cert-lens-wrap {
+      transition: opacity 0.3s ease, filter 0.3s ease;
+    }
+    .cert-lens-wrap .cert-badge {
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+    .cert-lens-wrap.lens-highlight .cert-badge {
+      transform: translateY(-1px) scale(1.04);
+    }
+    .cert-lens-wrap.lens-highlight[data-cert-color="amber"] .cert-badge {
+      border-color: rgba(251, 191, 36, 0.95);
+      box-shadow: 0 0 0 1.5px rgba(251, 191, 36, 0.75), 0 0 18px -2px rgba(245, 158, 11, 0.55);
+    }
+    .cert-lens-wrap.lens-highlight[data-cert-color="sky"] .cert-badge {
+      border-color: rgba(56, 189, 248, 0.95);
+      box-shadow: 0 0 0 1.5px rgba(56, 189, 248, 0.75), 0 0 18px -2px rgba(56, 189, 248, 0.55);
+    }
+    .cert-lens-wrap.lens-highlight[data-cert-color="emerald"] .cert-badge {
+      border-color: rgba(52, 211, 153, 0.95);
+      box-shadow: 0 0 0 1.5px rgba(52, 211, 153, 0.75), 0 0 18px -2px rgba(16, 185, 129, 0.55);
+    }
+    .cert-lens-wrap.lens-dimmed {
+      opacity: 0.42;
+      filter: saturate(0.6);
+    }
+
+    /* KPI Cards ALWAYS stay 100% crisp and bright; lens only intensifies border glow */
+    .kpi-kinetic-card.kpi-lens-boost {
+      box-shadow: 0 0 0 1.5px var(--kpi-beam, #10B981), 0 14px 32px -10px var(--kpi-shadow, rgba(16, 185, 129, 0.45));
+    }
+
+    /* SVG Radial Gauge & Vibrant Glowing Single Progress Bars */
+    .gauge-progress {
+      transition: stroke-dashoffset 1.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .velocity-bar-fill {
+      width: 0%;
+      position: relative;
+      overflow: visible;
+      transition: width 1.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .velocity-bar-fill .bar-shimmer {
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      overflow: hidden;
+    }
+    .velocity-bar-fill .bar-shimmer::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+      transform: translateX(-100%);
+      animation: telemetryScan 2.4s ease-in-out infinite;
+    }
+    .velocity-bar-emerald {
+      box-shadow: 0 0 18px rgba(16, 185, 129, 0.55), 0 0 6px rgba(52, 211, 153, 0.6);
+    }
+    .velocity-bar-sky {
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.55), 0 0 6px rgba(56, 189, 248, 0.6);
+    }
+
+    /* Animated Square Stat Boxes for Enterprise Delivery & Enablement */
+    @keyframes statBoxPulse {
+      0%, 100% { box-shadow: 0 0 0 0 var(--stat-glow, rgba(16, 185, 129, 0.35)), inset 0 1px 0 rgba(255, 255, 255, 0.14); }
+      50% { box-shadow: 0 0 20px -2px var(--stat-glow, rgba(16, 185, 129, 0.5)), inset 0 1px 0 rgba(255, 255, 255, 0.25); }
+    }
+    .delivery-stat-box {
+      position: relative;
+      overflow: hidden;
+      animation: statBoxPulse 3.6s ease-in-out infinite;
+      transition: transform 0.25s ease;
+    }
+    .delivery-stat-box::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent 30%, rgba(255, 255, 255, 0.18) 50%, transparent 70%);
+      transform: translateX(-130%);
+      animation: telemetryScan 4.2s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .delivery-stat-box:hover {
+      transform: scale(1.06);
+    }
+
+    /* Radar Node Pulse for Timeline */
+    @keyframes radarPing {
+      0% { transform: scale(1); opacity: 0.7; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    .timeline-radar::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      border: 1.5px solid currentColor;
+      animation: radarPing 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+
+    /* Active Nav Link */
+    .nav-link.active {
+      color: #10B981;
+      background-color: rgba(16, 185, 129, 0.12);
+    }
+    html:not(.dark) .nav-link.active {
+      color: #059669;
+      background-color: rgba(5, 150, 105, 0.1);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.28);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(148, 163, 184, 0.5);
+    }
+
+    /* Reduced Motion Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+
+    /* =========================================================================
+       6. EXECUTIVE PRINT / PDF EXPORT STYLESHEET (ZERO IMPACT ON SCREEN VIEW)
+       ========================================================================= */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 11mm 11mm 13mm 11mm;
+      }
+
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        animation: none !important;
+        transition: none !important;
+      }
+
+      html, body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        font-size: 9.5pt !important;
+        line-height: 1.42 !important;
+        overflow: visible !important;
+      }
+
+      /* Hide web-only interactive chrome & decorative overlays */
+      header,
+      #reading-progress,
+      #toast,
+      #case-modal,
+      #hero-canvas,
+      #portfolio-controls,
+      #quick-compose-card,
+      #timeline-spine,
+      .print-hide,
+      .animate-aurora,
+      .animate-aura-pulse,
+      .animate-orbit-cw,
+      .animate-orbit-ccw,
+      .animate-rim-spin,
+      .sheen-layer,
+      .exp-chevron {
+        display: none !important;
+      }
+
+      /* Disable pseudo-element masks, glow beams & shimmers that clip/vanish in PDF */
+      .kpi-kinetic-card::after,
+      .kpi-telemetry-bar::after,
+      .spotlight-card::before,
+      .delivery-stat-box::after,
+      .velocity-bar-fill .bar-shimmer::after,
+      .timeline-radar::after {
+        display: none !important;
+        content: none !important;
+      }
+
+      /* Force all scroll-reveal blocks, badges & accordions fully visible */
+      .reveal,
+      .cred-pill-anim,
+      .cert-lens-wrap,
+      .animate-kinetic-title {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+      }
+
+      .accordion-content {
+        display: block !important;
+        grid-template-rows: 1fr !important;
+        opacity: 1 !important;
+      }
+      .accordion-inner {
+        overflow: visible !important;
+      }
+
+      /* Ensure both AI & Operational panels print even if a tab filter was active */
+      #panel-ai,
+      #operational-impact {
+        display: grid !important;
+      }
+
+      /* Clean high-contrast typography overriding dark-mode & transparent gradients */
+      .bg-arch-grid {
+        background-image: none !important;
+      }
+      section, footer {
+        background: #ffffff !important;
+        border-color: #e2e8f0 !important;
+        padding-top: 14px !important;
+        padding-bottom: 14px !important;
+      }
+      #summary {
+        padding-top: 4px !important;
+        padding-bottom: 14px !important;
+      }
+
+      h1, h2, h3, h4, strong,
+      .dark\:text-white,
+      .dark\:text-slate-100,
+      .dark\:text-slate-200 {
+        color: #0f172a !important;
+      }
+      p, li,
+      .dark\:text-slate-300 {
+        color: #334155 !important;
+      }
+      .dark\:text-slate-400,
+      .text-slate-500 {
+        color: #475569 !important;
+      }
+
+      /* Fix invisible transparent gradient subheadline in PDF */
+      .print-subheadline {
+        background: none !important;
+        -webkit-background-clip: initial !important;
+        background-clip: initial !important;
+        color: #047857 !important;
+        -webkit-text-fill-color: #047857 !important;
+      }
+
+      /* High-contrast accent text colors for print */
+      .text-emerald-600, .dark\:text-emerald-400, .dark\:text-emerald-300, .text-emerald-400, .text-emerald-300 {
+        color: #047857 !important;
+      }
+      .text-sky-600, .dark\:text-sky-400, .dark\:text-sky-300, .text-sky-400, .text-sky-300 {
+        color: #0369a1 !important;
+      }
+      .text-amber-600, .dark\:text-amber-400, .dark\:text-amber-300, .text-amber-400, .text-amber-300 {
+        color: #b45309 !important;
+      }
+      .text-rose-600, .dark\:text-rose-400 {
+        color: #be123c !important;
+      }
+
+      /* Convert dark-surface & gradient cards into crisp light executive print cards */
+      .spotlight-card,
+      .kpi-kinetic-card,
+      .print-light-card,
+      .bg-white,
+      .dark\:bg-obsidian-900,
+      .dark\:bg-obsidian-900\/95,
+      .dark\:bg-obsidian-950,
+      .dark\:bg-obsidian-950\/75 {
+        background: #ffffff !important;
+        background-image: none !important;
+        box-shadow: none !important;
+        overflow: visible !important;
+      }
+      .print-light-card {
+        background: #f8fafc !important;
+        color: #0f172a !important;
+      }
+      .print-light-card h3,
+      .print-light-card .text-white,
+      .print-light-card strong {
+        color: #0f172a !important;
+      }
+      .print-light-card p,
+      .print-light-card .text-slate-300,
+      .print-light-card .text-sky-100 {
+        color: #334155 !important;
+      }
+      .print-light-card .bg-white\/5 {
+        background: #ffffff !important;
+      }
+
+      /* Crisp borders in print */
+      .dark\:border-slate-800,
+      .dark\:border-slate-800\/80,
+      .dark\:border-slate-700,
+      .dark\:border-slate-500\/40 {
+        border-color: #cbd5e1 !important;
+      }
+      .border-emerald-500\/40, .border-emerald-500\/35, .border-emerald-500\/30 {
+        border-color: #10b981 !important;
+      }
+      .border-sky-500\/40, .border-sky-500\/35, .border-sky-500\/30 {
+        border-color: #0284c7 !important;
+      }
+      .border-amber-500\/40, .border-amber-500\/35, .border-amber-500\/30 {
+        border-color: #d97706 !important;
+      }
+      .border-rose-500\/40 {
+        border-color: #e11d48 !important;
+      }
+
+      /* Prevent headings from orphaning and cards from splitting across pages */
+      h1, h2, h3 {
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+      }
+      .print-card-avoid,
+      .kpi-kinetic-card,
+      .experience-card,
+      .spotlight-card,
+      .print-light-card {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+
+      /* Dedicated A4 Print Grids (prevent narrow viewport stacking) */
+      .print-hero-grid {
+        display: grid !important;
+        grid-template-columns: 1fr 165px !important;
+        gap: 18px !important;
+        align-items: center !important;
+      }
+      .print-hero-left {
+        order: 1 !important;
+      }
+      .print-hero-right {
+        order: 2 !important;
+      }
+      #portrait-tilt-zone {
+        width: 148px !important;
+        height: 148px !important;
+        perspective: none !important;
+      }
+      #portrait-tilt-card {
+        transform: none !important;
+        transform-style: flat !important;
+      }
+      .print-portrait-frame {
+        width: 140px !important;
+        height: 140px !important;
+        border: 2.5px solid #10b981 !important;
+        padding: 2px !important;
+        box-shadow: none !important;
+      }
+      .print-portrait-caption {
+        margin-top: 8px !important;
+        padding: 6px 10px !important;
+        border: 1px solid #cbd5e1 !important;
+        background: #f8fafc !important;
+        box-shadow: none !important;
+      }
+
+      .print-kpi-grid {
+        display: grid !important;
+        grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+        gap: 8px !important;
+        margin-top: 16px !important;
+      }
+      .print-kpi-grid .kpi-kinetic-card {
+        padding: 10px !important;
+        grid-column: span 1 / span 1 !important;
+      }
+      .print-kpi-grid .kpi-counter {
+        font-size: 14pt !important;
+      }
+
+      .print-impact-grid {
+        display: grid !important;
+        grid-template-columns: 1.28fr 1fr !important;
+        gap: 12px !important;
+      }
+      .print-grid-2 {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px !important;
+      }
+      .print-grid-3 {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 10px !important;
+      }
+      .print-grid-4 {
+        display: grid !important;
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        gap: 10px !important;
+      }
+      .print-contact-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px !important;
+        grid-column: span 12 / span 12 !important;
+      }
+      .print-contact-grid > div {
+        margin-top: 0 !important;
+      }
+
+      /* Fix SVG radial gauges & glowing velocity bars in PDF even without scroll */
+      .gauge-progress[data-gauge-percent="40"] {
+        stroke-dashoffset: 120.64 !important;
+      }
+      .gauge-progress[data-gauge-percent="30"] {
+        stroke-dashoffset: 140.74 !important;
+      }
+      .velocity-bar-fill[data-width="60%"] {
+        width: 60% !important;
+        box-shadow: none !important;
+      }
+      .velocity-bar-fill[data-width="50%"] {
+        width: 50% !important;
+        box-shadow: none !important;
+      }
+
+      /* Fix clipped numbers in Enterprise Delivery & Enablement stat boxes */
+      .delivery-stat-box {
+        width: 4.65rem !important;
+        min-width: 4.65rem !important;
+        height: auto !important;
+        min-height: 3.1rem !important;
+        padding: 0.35rem 0.25rem !important;
+        overflow: visible !important;
+        box-shadow: none !important;
+        background: #ffffff !important;
+        border-width: 1.5px !important;
+      }
+      .delivery-stat-box span {
+        white-space: nowrap !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 dark:bg-obsidian-950 dark:text-slate-50 font-sans antialiased selection:bg-emerald-500/30 selection:text-emerald-200 transition-colors duration-300 overflow-x-hidden">
+
+  <!-- Top Reading Progress Beam -->
+  <div id="reading-progress" aria-hidden="true"></div>
+
+  <!-- Sliding Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-[70] pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
+    <div class="flex items-center gap-2.5 px-4 py-3 rounded-xl bg-obsidian-900 dark:bg-slate-100 text-white dark:text-obsidian-950 shadow-2xl border border-emerald-500/40 text-sm font-medium">
+      <svg class="w-4 h-4 text-emerald-400 dark:text-emerald-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+      </svg>
+      <span id="toast-message">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       1. STICKY GLASS NAVIGATION BAR (NO PDF BUTTONS)
+       ========================================================================= -->
+  <header class="sticky top-0 z-50 backdrop-blur-xl bg-white/80 dark:bg-obsidian-950/80 border-b border-slate-200/80 dark:border-slate-800/70 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand Mark with Mini Circular Avatar -->
+        <a href="#summary" class="flex items-center gap-3 group focus:outline-none">
+          <div class="relative w-9 h-9 rounded-full p-[1.5px] bg-gradient-to-br from-emerald-500 via-sky-500 to-amber-400 shadow-sm group-hover:shadow-emerald-500/30 transition-shadow shrink-0">
+            <img
+              src="./profile.jpg"
+              alt="Mithun Manohar"
+              class="profile-photo-img w-full h-full rounded-full object-cover object-top bg-obsidian-900"
+            />
+            <div class="profile-fallback hidden w-full h-full rounded-full bg-obsidian-950 border border-emerald-500/30 flex items-center justify-center font-heading font-extrabold text-xs tracking-tight text-emerald-400">
+              MM
+            </div>
+            <span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-obsidian-950" title="Open to Leadership &amp; IC Roles"></span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-heading font-bold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white leading-none">Mithun Manohar</span>
+            <span class="font-mono text-[10px] text-emerald-600 dark:text-emerald-400 tracking-wider uppercase mt-0.5 hidden sm:block">Audit &bull; Cyber &bull; AI</span>
+          </div>
+        </a>
+
+        <!-- Desktop Scroll-Spy Navigation -->
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Primary Navigation">
+          <a href="#summary" class="nav-link px-3 py-2 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Overview</a>
+          <a href="#ai-leadership" class="nav-link px-3 py-2 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">AI &amp; Impact</a>
+          <a href="#operational-impact" class="nav-link px-3 py-2 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Operational Impact</a>
+          <a href="#experience" class="nav-link px-3 py-2 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Experience</a>
+          <a href="#portfolio" class="nav-link px-3 py-2 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Portfolio</a>
+          <a href="#credentials" class="nav-link px-3 py-2 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Credentials</a>
+          <a href="#contact" class="nav-link px-3 py-2 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Utility Controls (No Command Palette, No PDF) -->
+        <div class="flex items-center gap-2">
+          <!-- Theme Toggle -->
+          <button type="button" id="theme-toggle" aria-label="Toggle Dark/Light Theme" class="p-2 rounded-lg border border-slate-200 dark:border-slate-700/80 bg-slate-100/80 dark:bg-obsidian-900 text-slate-700 dark:text-slate-300 hover:border-sky-500/50 hover:text-sky-600 dark:hover:text-sky-400 transition-colors">
+            <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+
+          <!-- Connect CTA -->
+          <a href="#contact" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm shadow-emerald-600/20 transition-all hover:-translate-y-0.5">
+            <span>Connect</span>
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button type="button" id="mobile-menu-btn" aria-label="Open Navigation Menu" aria-expanded="false" class="lg:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-700/80 bg-slate-100/80 dark:bg-obsidian-900 text-slate-700 dark:text-slate-300">
+            <svg id="hamburger-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="hamburger-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-obsidian-950/95 backdrop-blur-xl px-4 pt-3 pb-5 space-y-1">
+      <a href="#summary" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">Overview</a>
+      <a href="#ai-leadership" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">AI &amp; Impact</a>
+      <a href="#operational-impact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">Operational Impact</a>
+      <a href="#experience" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">Professional Experience</a>
+      <a href="#portfolio" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">Assurance Portfolio (14)</a>
+      <a href="#credentials" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">Credentials &amp; Awards</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================================
+         2. KINETIC EXECUTIVE HERO SECTION + EXPANDED CIRCULAR ORBITAL PORTRAIT
+         ========================================================================= -->
+    <section id="summary" class="relative overflow-hidden pt-8 pb-16 sm:pt-12 sm:pb-20 bg-arch-grid">
+      <!-- Interactive Security Constellation Canvas -->
+      <canvas id="hero-canvas" class="pointer-events-none absolute inset-0 w-full h-full opacity-80 dark:opacity-90" aria-hidden="true"></canvas>
+
+      <!-- Breathing Ambient Executive Aurora -->
+      <div class="animate-aurora pointer-events-none absolute -top-24 left-1/2 w-[780px] h-[380px] rounded-full bg-gradient-to-r from-emerald-500/20 via-sky-500/15 to-amber-500/10 blur-3xl"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Recruiter Lens Bar with Smooth Gliding Pill -->
+        <div class="print-hide mb-8 p-2 sm:p-2.5 rounded-2xl backdrop-blur-md bg-white/75 dark:bg-obsidian-900/75 border border-slate-200/80 dark:border-slate-800/90 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5 px-2">
+            <span class="relative flex h-2.5 w-2.5 shrink-0">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+            </span>
+            <span class="font-mono text-[11px] font-semibold uppercase tracking-widest text-emerald-700 dark:text-emerald-300">Recruiter Lens:</span>
+            <span class="text-xs text-slate-500 dark:text-slate-400 hidden md:inline">Highlight credentials &amp; metrics by leadership track</span>
+          </div>
+
+          <div class="relative inline-flex flex-wrap sm:flex-nowrap items-center gap-1 p-1 rounded-xl bg-slate-100/90 dark:bg-obsidian-950/90 border border-slate-200/80 dark:border-slate-800">
+            <span id="lens-glider" class="hidden sm:block absolute top-1 bottom-1 left-1 rounded-lg bg-emerald-600 shadow-md shadow-emerald-600/30 transition-all duration-300 ease-out pointer-events-none"></span>
+            <button type="button" data-lens="all" class="lens-btn relative z-10 px-3 py-1.5 rounded-lg text-xs font-semibold text-white bg-emerald-600 sm:bg-transparent transition-colors">
+              All-Domain Executive
+            </button>
+            <button type="button" data-lens="ai-cyber" class="lens-btn relative z-10 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors">
+              AI &amp; Cyber Governance
+            </button>
+            <button type="button" data-lens="sox-reg" class="lens-btn relative z-10 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors">
+              SOX &amp; Regulatory Audit
+            </button>
+          </div>
+        </div>
+
+        <div class="print-hero-grid grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Column: Executive Positioning & Credential Matrix -->
+          <div class="print-hero-left lg:col-span-7 order-2 lg:order-1">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-emerald-500/35 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-xs font-mono font-semibold uppercase tracking-wider mb-5">
+              <span class="relative flex h-2 w-2">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+              </span>
+              Open to Leadership &amp; IC Roles &bull; 2027 Ready
+            </div>
+
+            <div class="overflow-hidden">
+              <h1 class="animate-kinetic-title font-heading font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-slate-900 dark:text-white leading-[1.06] uppercase">
+                Mithun Manohar
+              </h1>
+            </div>
+
+            <p class="print-subheadline mt-4 font-heading text-lg sm:text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 via-sky-400 to-emerald-500 animate-gradient-sheen">
+              Enterprise Technology Risk &amp; Assurance &nbsp;|&nbsp; Fortune 50 &amp; Global Banking
+            </p>
+
+            <!-- Color-Coded 8 Global Credentials Row (Contour-Matched Rounded Lens Glow) -->
+            <div class="mt-5 flex flex-wrap items-center gap-2" aria-label="8 Global Professional Credentials">
+              <!-- Amber: Finance & IT Audit -->
+              <div class="cert-lens-wrap cred-pill-anim relative group" style="animation-delay: 0.05s;" data-cert-color="amber" data-lens-tags="sox-reg">
+                <span class="cert-badge inline-block px-2.5 py-1 rounded-lg font-mono text-xs font-semibold bg-amber-500/15 text-amber-800 dark:text-amber-300 border border-amber-500/40 cursor-default">CA</span>
+                <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-1 rounded-md text-[11px] font-mono bg-obsidian-900 text-white border border-amber-500/40 shadow-xl z-30">Chartered Accountant (ICAI)</span>
+              </div>
+
+              <div class="cert-lens-wrap cred-pill-anim relative group" style="animation-delay: 0.1s;" data-cert-color="amber" data-lens-tags="sox-reg">
+                <span class="cert-badge inline-block px-2.5 py-1 rounded-lg font-mono text-xs font-semibold bg-amber-500/15 text-amber-800 dark:text-amber-300 border border-amber-500/40 cursor-default">ACCA</span>
+                <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-1 rounded-md text-[11px] font-mono bg-obsidian-900 text-white border border-amber-500/40 shadow-xl z-30">Chartered Certified Accountant (UK)</span>
+              </div>
+
+              <div class="cert-lens-wrap cred-pill-anim relative group" style="animation-delay: 0.15s;" data-cert-color="amber" data-lens-tags="sox-reg ai-cyber">
+                <span class="cert-badge inline-block px-2.5 py-1 rounded-lg font-mono text-xs font-semibold bg-amber-500/15 text-amber-800 dark:text-amber-300 border border-amber-500/40 cursor-default">CISA</span>
+                <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-1 rounded-md text-[11px] font-mono bg-obsidian-900 text-white border border-amber-500/40 shadow-xl z-30">Certified Information Systems Auditor</span>
+              </div>
+
+              <span class="hidden sm:inline-block h-4 w-px bg-slate-300 dark:bg-slate-700 mx-0.5" aria-hidden="true"></span>
+
+              <!-- Sky: Cyber & Cloud Security -->
+              <div class="cert-lens-wrap cred-pill-anim relative group" style="animation-delay: 0.2s;" data-cert-color="sky" data-lens-tags="ai-cyber">
+                <span class="cert-badge inline-block px-2.5 py-1 rounded-lg font-mono text-xs font-semibold bg-sky-500/15 text-sky-800 dark:text-sky-300 border border-sky-500/40 cursor-default">CISSP</span>
+                <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-1 rounded-md text-[11px] font-mono bg-obsidian-900 text-white border border-sky-500/40 shadow-xl z-30">Certified Information Systems Security Professional</span>
+              </div>
+
+              <div class="cert-lens-wrap cred-pill-anim relative group" style="animation-delay: 0.25s;" data-cert-color="sky" data-lens-tags="ai-cyber sox-reg">
+                <span class="cert-badge inline-block px-2.5 py-1 rounded-lg font-mono text-xs font-semibold bg-sky-500/15 text-sky-800 dark:text-sky-300 border border-sky-500/40 cursor-default">CISM</span>
+                <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-1 rounded-md text-[11px] font-mono bg-obsidian-900 text-white border border-sky-500/40 shadow-xl z-30">Certified Information Security Manager</span>
+              </div>
+
+              <div class="cert-lens-wrap cred-pill-anim relative group" style="animation-delay: 0.3s;" data-cert-color="sky" data-lens-tags="ai-cyber">
+                <span class="cert-badge inline-block px-2.5 py-1 rounded-lg font-mono text-xs font-semibold bg-sky-500/15 text-sky-800 dark:text-sky-300 border border-sky-500/40 cursor-default">CCSP</span>
+                <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-1 rounded-md text-[11px] font-mono bg-obsidian-900 text-white border border-sky-500/40 shadow-xl z-30">Certified Cloud Security Professional</span>
+              </div>
+
+              <span class="hidden sm:inline-block h-4 w-px bg-slate-300 dark:bg-slate-700 mx-0.5" aria-hidden="true"></span>
+
+              <!-- Emerald: AI Governance & Security -->
+              <div class="cert-lens-wrap cred-pill-anim relative group" style="animation-delay: 0.35s;" data-cert-color="emerald" data-lens-tags="ai-cyber">
+                <span class="cert-badge inline-block px-2.5 py-1 rounded-lg font-mono text-xs font-semibold bg-emerald-500/15 text-emerald-800 dark:text-emerald-300 border border-emerald-500/40 cursor-default">AAIA</span>
+                <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-1 rounded-md text-[11px] font-mono bg-obsidian-900 text-white border border-emerald-500/40 shadow-xl z-30">Advanced in AI Audit (ISACA 2026)</span>
+              </div>
+
+              <div class="cert-lens-wrap cred-pill-anim relative group" style="animation-delay: 0.4s;" data-cert-color="emerald" data-lens-tags="ai-cyber">
+                <span class="cert-badge inline-block px-2.5 py-1 rounded-lg font-mono text-xs font-semibold bg-emerald-500/15 text-emerald-800 dark:text-emerald-300 border border-emerald-500/40 cursor-default">AAISM</span>
+                <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-1 rounded-md text-[11px] font-mono bg-obsidian-900 text-white border border-emerald-500/40 shadow-xl z-30">Advanced in AI Security Management (ISACA 2026)</span>
+              </div>
+            </div>
+
+            <!-- Compact Credential Domain Micro-Legend -->
+            <div class="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] font-mono text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-amber-500"></span>Finance &amp; IT Audits</span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-sky-500"></span>Cyber &amp; Cloud Security</span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>AI Audit &amp; Security</span>
+            </div>
+
+            <!-- Executive Summary -->
+            <p class="mt-5 text-base sm:text-lg leading-relaxed text-slate-600 dark:text-slate-300 max-w-2xl">
+              Certified professional with 10 years of progressive experience spanning external audit, internal audit, and risk consultancy roles across multiple industries. Proven track record of driving compliance across complex international regulatory landscapes, including US (NIST, GLBA, SOX), European (GDPR, ECB), and APAC (MAS, RBI) security and privacy mandates.
+            </p>
+
+            <!-- Action Buttons (Single Horizontal Row on Desktop) -->
+            <div class="print-hide mt-8 flex flex-wrap lg:flex-nowrap items-center gap-2.5">
+              <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap bg-emerald-600 hover:bg-emerald-500 text-white shadow-lg shadow-emerald-600/25 transition-all hover:-translate-y-0.5">
+                <span>Connect</span>
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+              <a href="#portfolio" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap border border-slate-300 dark:border-slate-700 bg-white/90 dark:bg-obsidian-900/90 text-slate-800 dark:text-slate-100 hover:border-emerald-500/60 hover:text-emerald-600 dark:hover:text-emerald-400 transition-all hover:-translate-y-0.5">
+                <span>Explore Assurance</span>
+              </a>
+              <a href="https://www.linkedin.com/in/mithun888/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap border border-slate-300 dark:border-slate-700 bg-white/90 dark:bg-obsidian-900/90 text-slate-800 dark:text-slate-100 hover:border-sky-500/60 hover:text-sky-600 dark:hover:text-sky-400 transition-all hover:-translate-y-0.5">
+                <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+              <button type="button" title="Print or Save as PDF (Ctrl+P / Cmd+P)" class="save-pdf-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap border border-slate-300 dark:border-slate-700 bg-white/90 dark:bg-obsidian-900/90 text-slate-800 dark:text-slate-100 hover:border-amber-500/60 hover:text-amber-600 dark:hover:text-amber-400 transition-all hover:-translate-y-0.5">
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0110.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0l.229 2.523a1.125 1.125 0 01-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0021 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 00-1.913-.247M6.34 18H5.25A2.25 2.25 0 013 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 011.913-.247m10.5 0a48.536 48.536 0 00-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5zm-3 0h.008v.008H15V10.5z" />
+                </svg>
+                <span>Save PDF</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Expanded Circular Orbital Portrait (Full Inner Diameter) -->
+          <div class="print-hero-right lg:col-span-5 order-1 lg:order-2 flex flex-col items-center justify-center">
+            <div id="portrait-tilt-zone" class="portrait-tilt-wrap relative w-[310px] sm:w-[370px] xl:w-[420px] aspect-square flex items-center justify-center">
+              <!-- Breathing Ambient Aura -->
+              <div class="animate-aura-pulse pointer-events-none absolute -inset-4 rounded-full bg-gradient-to-tr from-emerald-500/25 via-sky-500/20 to-amber-500/15 blur-2xl"></div>
+
+              <div id="portrait-tilt-card" class="portrait-tilt-inner relative w-full h-full flex items-center justify-center">
+                <!-- Outer Clockwise Rotating SVG Telemetry Ring -->
+                <svg class="animate-orbit-cw pointer-events-none absolute inset-0 w-full h-full" viewBox="0 0 420 420" fill="none" aria-hidden="true">
+                  <circle cx="210" cy="210" r="204" stroke="url(#orbGradOuter)" stroke-width="1.25" stroke-dasharray="6 9" opacity="0.65" />
+                  <circle cx="210" cy="6" r="5" fill="#10B981" />
+                  <circle cx="210" cy="6" r="10" fill="#10B981" opacity="0.28" />
+                  <circle cx="414" cy="210" r="3.5" fill="#38BDF8" />
+                  <circle cx="210" cy="414" r="3.5" fill="#F59E0B" />
+                  <defs>
+                    <linearGradient id="orbGradOuter" x1="0" y1="0" x2="420" y2="420" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#10B981" />
+                      <stop offset="0.5" stop-color="#38BDF8" />
+                      <stop offset="1" stop-color="#F59E0B" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+
+                <!-- Inner Counter-Rotating Metallic Arc Ring -->
+                <svg class="animate-orbit-ccw pointer-events-none absolute inset-2.5 w-[calc(100%-1.25rem)] h-[calc(100%-1.25rem)]" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+                  <circle cx="200" cy="200" r="196" stroke="url(#orbGradInner)" stroke-width="1.8" stroke-dasharray="84 42 26 42" stroke-linecap="round" opacity="0.75" />
+                  <defs>
+                    <linearGradient id="orbGradInner" x1="400" y1="0" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#38BDF8" />
+                      <stop offset="0.55" stop-color="#10B981" />
+                      <stop offset="1" stop-color="#F59E0B" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+
+                <!-- Full-Diameter Circular Portrait Frame Inside the Circling Animation -->
+                <div class="print-portrait-frame relative w-[calc(100%-2.25rem)] h-[calc(100%-2.25rem)] rounded-full p-[3px] shadow-2xl shadow-emerald-950/40 overflow-hidden">
+                  <!-- Spinning Conic Luminous Rim -->
+                  <div class="animate-rim-spin pointer-events-none absolute -inset-4 bg-[conic-gradient(from_0deg,#10B981_0deg,#38BDF8_110deg,transparent_180deg,#F59E0B_270deg,#10B981_360deg)] opacity-90"></div>
+
+                  <!-- Inner Circular Photo Mask -->
+                  <div class="relative w-full h-full rounded-full overflow-hidden bg-obsidian-950 ring-2 ring-inset ring-white/15">
+                    <img
+                      src="./profile.jpg"
+                      alt="Mithun Manohar - Enterprise Technology Risk &amp; Assurance Leader"
+                      class="profile-photo-img w-full h-full object-cover object-[50%_24%] scale-[1.08] transition-transform duration-700 hover:scale-[1.12]"
+                    />
+
+                    <!-- Executive Monogram Fallback + Optional Local Preview Picker -->
+                    <div class="profile-fallback hidden w-full h-full bg-gradient-to-br from-obsidian-950 via-obsidian-900 to-slate-900 flex flex-col items-center justify-center p-6 text-center">
+                      <div class="w-28 h-28 rounded-full bg-emerald-500/10 border border-emerald-500/35 flex items-center justify-center shadow-lg shadow-emerald-500/15">
+                        <span class="font-heading font-extrabold text-4xl tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-sky-400">MM</span>
+                      </div>
+                      <p class="mt-4 font-heading font-bold text-base text-white">Mithun Manohar</p>
+                      <p class="mt-0.5 font-mono text-xs text-emerald-400">Cybersecurity Auditor</p>
+                      <label class="print-hide mt-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] font-mono font-semibold bg-white/10 hover:bg-emerald-500/20 text-slate-200 border border-white/15 cursor-pointer transition-colors">
+                        <span>Preview Photo</span>
+                        <input type="file" accept="image/*" class="hidden" onchange="previewLocalProfilePhoto(this)" />
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Frosted Executive Caption Pill Below Portrait -->
+            <div class="print-portrait-caption -mt-4 relative z-20 px-5 py-2.5 rounded-2xl backdrop-blur-xl bg-white/90 dark:bg-obsidian-900/90 border border-slate-200/80 dark:border-emerald-500/30 shadow-xl text-center">
+              <div class="font-heading font-bold text-xs sm:text-sm text-slate-900 dark:text-white leading-tight">Cybersecurity Auditor</div>
+              <div class="font-mono text-[10px] sm:text-[11px] text-emerald-700 dark:text-emerald-400 mt-0.5">10 Years Experience &bull; Bangalore, India</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- =====================================================================
+             3. 5-CARD KINETIC HERO KPI STRIP (PERMANENTLY BRIGHT + LIGHT-BEAM SWEEP)
+             ===================================================================== -->
+        <div class="print-kpi-grid mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 reveal">
+          <!-- KPI 1: White / Silver -->
+          <div class="kpi-kinetic-card spotlight-card p-5 bg-white/95 dark:bg-obsidian-900/95 border border-slate-300/80 dark:border-slate-500/40 shadow-sm" style="--kpi-beam: #F8FAFC; --kpi-shadow: rgba(248, 250, 252, 0.25); --card-glow: rgba(248, 250, 252, 0.12); animation-delay: 0s;" data-kpi-lens="sox-reg">
+            <div class="flex items-center justify-between">
+              <div class="kpi-counter font-mono font-bold text-2xl xl:text-3xl tracking-tight text-slate-900 dark:text-white leading-none" data-target="0" data-suffix="">0</div>
+              <span class="w-2.5 h-2.5 rounded-full bg-slate-400 dark:bg-white shadow-[0_0_10px_rgba(255,255,255,0.75)]"></span>
+            </div>
+            <p class="mt-3 text-xs sm:text-[13px] text-slate-600 dark:text-slate-300 leading-snug">External SOX Deficiencies (Across 40 SOX ITGCs)</p>
+            <div class="kpi-telemetry-bar relative mt-4 h-0.5 w-full rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"></div>
+          </div>
+
+          <!-- KPI 2: Emerald -->
+          <div class="kpi-kinetic-card spotlight-card p-5 bg-white/95 dark:bg-obsidian-900/95 border border-emerald-500/40 shadow-sm" style="--kpi-beam: #10B981; --kpi-shadow: rgba(16, 185, 129, 0.35); --card-glow: rgba(16, 185, 129, 0.15); animation-delay: 0.45s;" data-kpi-lens="sox-reg ai-cyber">
+            <div class="flex items-center justify-between">
+              <div class="kpi-counter font-mono font-bold text-2xl xl:text-3xl tracking-tight text-emerald-600 dark:text-emerald-400 leading-none" data-target="50" data-suffix="% YoY">50% YoY</div>
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 shadow-[0_0_10px_rgba(16,185,129,0.85)]"></span>
+            </div>
+            <p class="mt-3 text-xs sm:text-[13px] text-slate-600 dark:text-slate-300 leading-snug">Reduction in SOX ITGC Audit Deficiencies</p>
+            <div class="kpi-telemetry-bar relative mt-4 h-0.5 w-full rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"></div>
+          </div>
+
+          <!-- KPI 3: Sky Blue -->
+          <div class="kpi-kinetic-card spotlight-card p-5 bg-white/95 dark:bg-obsidian-900/95 border border-sky-500/40 shadow-sm" style="--kpi-beam: #38BDF8; --kpi-shadow: rgba(56, 189, 248, 0.35); --card-glow: rgba(56, 189, 248, 0.15); animation-delay: 0.9s;" data-kpi-lens="sox-reg">
+            <div class="flex items-center justify-between">
+              <div class="kpi-counter font-mono font-bold text-2xl xl:text-3xl tracking-tight text-sky-600 dark:text-sky-400 leading-none" data-target="30" data-suffix="">30</div>
+              <span class="w-2.5 h-2.5 rounded-full bg-sky-500 shadow-[0_0_10px_rgba(56,189,248,0.85)]"></span>
+            </div>
+            <p class="mt-3 text-xs sm:text-[13px] text-slate-600 dark:text-slate-300 leading-snug">Associates Managed Across 100 Client Portfolios</p>
+            <div class="kpi-telemetry-bar relative mt-4 h-0.5 w-full rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"></div>
+          </div>
+
+          <!-- KPI 4: Rose / Coral -->
+          <div class="kpi-kinetic-card spotlight-card p-5 bg-white/95 dark:bg-obsidian-900/95 border border-rose-500/40 shadow-sm" style="--kpi-beam: #FB7185; --kpi-shadow: rgba(251, 113, 133, 0.35); --card-glow: rgba(251, 113, 133, 0.15); animation-delay: 1.35s;" data-kpi-lens="ai-cyber">
+            <div class="flex items-center justify-between">
+              <div class="kpi-counter font-mono font-bold text-2xl xl:text-3xl tracking-tight text-rose-600 dark:text-rose-400 leading-none" data-target="1900" data-format="comma" data-suffix="">1,900</div>
+              <span class="w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_10px_rgba(251,113,133,0.85)]"></span>
+            </div>
+            <p class="mt-3 text-xs sm:text-[13px] text-slate-600 dark:text-slate-300 leading-snug">Enterprise Stores Infrastructure Audited</p>
+            <div class="kpi-telemetry-bar relative mt-4 h-0.5 w-full rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"></div>
+          </div>
+
+          <!-- KPI 5: Warm Amber / Gold -->
+          <div class="kpi-kinetic-card spotlight-card p-5 bg-white/95 dark:bg-obsidian-900/95 border border-amber-500/40 shadow-sm sm:col-span-2 lg:col-span-1" style="--kpi-beam: #FBBF24; --kpi-shadow: rgba(251, 191, 36, 0.35); --card-glow: rgba(251, 191, 36, 0.15); animation-delay: 1.8s;" data-kpi-lens="ai-cyber sox-reg">
+            <div class="flex items-center justify-between">
+              <div class="kpi-counter font-mono font-bold text-2xl xl:text-3xl tracking-tight text-amber-600 dark:text-amber-400 leading-none" data-target="3" data-suffix=" Awards">3 Awards</div>
+              <span class="w-2.5 h-2.5 rounded-full bg-amber-500 shadow-[0_0_10px_rgba(251,191,36,0.85)]"></span>
+            </div>
+            <p class="mt-3 text-xs sm:text-[13px] text-slate-600 dark:text-slate-300 leading-snug">Target (2025, 2024) &amp; Soci&eacute;t&eacute; G&eacute;n&eacute;rale (2023)</p>
+            <div class="kpi-telemetry-bar relative mt-4 h-0.5 w-full rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. AI GOVERNANCE, AUDIT TRANSFORMATION & OPERATIONAL IMPACT DASHBOARD
+         ========================================================================= -->
+    <section id="ai-leadership" class="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 reveal">
+          <div>
+            <div class="flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" />
+              </svg>
+              <span>Executive Differentiator &amp; Velocity</span>
+            </div>
+            <h2 class="mt-2 font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-slate-900 dark:text-white">
+              AI Governance &amp; Operational Impact
+            </h2>
+            <p class="mt-2 text-slate-600 dark:text-slate-400 max-w-2xl">
+              Bridging enterprise cybersecurity assurance with applied Generative AI workflows, formal ISACA AI governance credentials, and measurable delivery acceleration.
+            </p>
+          </div>
+
+          <!-- Impact Dashboard Switcher -->
+          <div class="print-hide inline-flex items-center p-1 rounded-xl bg-slate-200/70 dark:bg-obsidian-900 border border-slate-300/70 dark:border-slate-800 self-start lg:self-auto">
+            <button type="button" data-impact-tab="all" class="impact-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-obsidian-800 text-slate-900 dark:text-white shadow-sm transition-all">All Impact</button>
+            <button type="button" data-impact-tab="ai" class="impact-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all">AI Transformation</button>
+            <button type="button" data-impact-tab="ops" class="impact-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all">Operational Impact</button>
+          </div>
+        </div>
+
+        <!-- PANEL 1: AI GOVERNANCE & TRANSFORMATION -->
+        <div id="panel-ai" class="print-impact-grid mt-8 grid lg:grid-cols-12 gap-6 reveal">
+          <!-- Left: Animated Radial Gauges & AI Initiatives -->
+          <div class="lg:col-span-7 spotlight-card p-6 sm:p-8 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-5 border-b border-slate-200 dark:border-slate-800">
+              <div>
+                <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white">AI Transformations in Enterprise Audit</h3>
+                <p class="text-xs font-mono text-slate-500 dark:text-slate-400 mt-0.5">TARGET CORPORATION (FORTUNE 50)</p>
+              </div>
+              <span class="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">
+                Applied GenAI
+              </span>
+            </div>
+
+            <!-- 2 Animated SVG Radial Gauges -->
+            <div class="mt-6 grid sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-xl bg-slate-50 dark:bg-obsidian-950/75 border border-slate-200/80 dark:border-slate-800 flex items-center gap-4">
+                <div class="relative w-20 h-20 shrink-0">
+                  <svg class="w-full h-full -rotate-90" viewBox="0 0 80 80">
+                    <circle cx="40" cy="40" r="32" fill="none" stroke="currentColor" class="text-slate-200 dark:text-slate-800" stroke-width="6" />
+                    <circle cx="40" cy="40" r="32" fill="none" stroke="#10B981" stroke-width="6" stroke-linecap="round" stroke-dasharray="201.06" stroke-dashoffset="201.06" data-gauge-percent="40" class="gauge-progress" />
+                  </svg>
+                  <div class="absolute inset-0 flex items-center justify-center font-mono font-bold text-sm text-emerald-600 dark:text-emerald-400">-40%</div>
+                </div>
+                <div>
+                  <div class="font-heading font-semibold text-sm text-slate-900 dark:text-white">First-Level Audit Review</div>
+                  <p class="mt-1 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Designed comprehensive workflow in <strong class="text-slate-800 dark:text-slate-200">ChatGPT (Enterprise)</strong>, cutting review hours by 40%.
+                  </p>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-slate-50 dark:bg-obsidian-950/75 border border-slate-200/80 dark:border-slate-800 flex items-center gap-4">
+                <div class="relative w-20 h-20 shrink-0">
+                  <svg class="w-full h-full -rotate-90" viewBox="0 0 80 80">
+                    <circle cx="40" cy="40" r="32" fill="none" stroke="currentColor" class="text-slate-200 dark:text-slate-800" stroke-width="6" />
+                    <circle cx="40" cy="40" r="32" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" stroke-dasharray="201.06" stroke-dashoffset="201.06" data-gauge-percent="30" class="gauge-progress" />
+                  </svg>
+                  <div class="absolute inset-0 flex items-center justify-center font-mono font-bold text-sm text-sky-600 dark:text-sky-400">30%</div>
+                </div>
+                <div>
+                  <div class="font-heading font-semibold text-sm text-slate-900 dark:text-white">Routine Control Execution</div>
+                  <p class="mt-1 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Oversaw <strong class="text-slate-800 dark:text-slate-200">MS Copilot</strong> adoption in routine audit tasks, optimizing control execution hours by 30% YoY.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2 Strategic AI Initiatives -->
+            <div class="mt-4 grid sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-xl bg-slate-50 dark:bg-obsidian-950/75 border border-slate-200/80 dark:border-slate-800">
+                <div class="flex items-center gap-2 text-emerald-600 dark:text-emerald-400 font-heading font-semibold text-sm">
+                  <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
+                  </svg>
+                  <span>Longitudinal Risk Intelligence</span>
+                </div>
+                <p class="mt-2 text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  Synthesized historical audit reports using AI models to assess risk metric progressions across audit cycles.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-xl bg-slate-50 dark:bg-obsidian-950/75 border border-slate-200/80 dark:border-slate-800">
+                <div class="flex items-center gap-2 text-sky-600 dark:text-sky-400 font-heading font-semibold text-sm">
+                  <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+                  </svg>
+                  <span>AI-First Operating Culture</span>
+                </div>
+                <p class="mt-2 text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  Upskilled non-technology staff to cultivate an AI-first operating culture and achieve AI adoption targets.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: 2026 ISACA AI & Security Leadership Stack -->
+          <div class="print-light-card lg:col-span-5 spotlight-card p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-slate-900 via-obsidian-900 to-obsidian-950 text-white border border-emerald-500/35 shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 font-mono text-xs font-semibold">
+                <span>ISACA &bull; AI AUDIT &amp; GOVERNANCE</span>
+              </div>
+              <h3 class="mt-4 font-heading font-bold text-xl sm:text-2xl text-white">
+                AI Leadership &amp; Governance Readiness
+              </h3>
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                Equipped for next-generation enterprise AI risk, model assurance, and security leadership with 3 premier ISACA credentials earned in 2026:
+              </p>
+
+              <div class="mt-6 space-y-3">
+                <div class="p-4 rounded-xl bg-white/5 border border-emerald-500/30 hover:border-emerald-400/70 transition-colors">
+                  <div class="flex items-center justify-between">
+                    <span class="font-mono font-bold text-emerald-400 text-base">AAIA</span>
+                    <span class="font-mono text-xs text-slate-400">ISACA &bull; US, 2026</span>
+                  </div>
+                  <div class="mt-1 font-medium text-sm text-white">Advanced in AI Audit</div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-white/5 border border-emerald-500/30 hover:border-emerald-400/70 transition-colors">
+                  <div class="flex items-center justify-between">
+                    <span class="font-mono font-bold text-emerald-400 text-base">AAISM</span>
+                    <span class="font-mono text-xs text-slate-400">ISACA &bull; US, 2026</span>
+                  </div>
+                  <div class="mt-1 font-medium text-sm text-white">Advanced in AI Security Management</div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-white/5 border border-sky-500/30 hover:border-sky-400/70 transition-colors">
+                  <div class="flex items-center justify-between">
+                    <span class="font-mono font-bold text-sky-400 text-base">CISM</span>
+                    <span class="font-mono text-xs text-slate-400">ISACA &bull; US, 2026</span>
+                  </div>
+                  <div class="mt-1 font-medium text-sm text-white">Certified Information Security Manager</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-slate-800 flex items-center justify-between text-xs font-mono text-slate-400">
+              <span>AI GOVERNANCE &amp; SECURITY</span>
+              <span class="text-emerald-400">ISACA VERIFIED</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANEL 2: OPERATIONAL VELOCITY & ENTERPRISE DELIVERY -->
+        <div id="operational-impact" class="print-impact-grid mt-6 grid lg:grid-cols-12 gap-6 reveal">
+          <!-- Left: Operational Velocity & Enablement (Single Glowing Bar + Unified Full-Word Pill) -->
+          <div class="lg:col-span-7 spotlight-card p-6 sm:p-8 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-5 border-b border-slate-200 dark:border-slate-800">
+              <div>
+                <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white">Operational Velocity &amp; Enablement</h3>
+                <p class="text-xs font-mono text-slate-500 dark:text-slate-400 mt-0.5">TARGET CORPORATION (FORTUNE 50)</p>
+              </div>
+              <span class="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/25">
+                Process Excellence
+              </span>
+            </div>
+
+            <div class="mt-6 space-y-5">
+              <!-- Velocity Item 1 -->
+              <div class="p-5 rounded-xl bg-slate-50 dark:bg-obsidian-950/75 border border-slate-200/80 dark:border-slate-800">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-heading font-semibold text-sm sm:text-base text-slate-900 dark:text-white">Control Delivery Timelines</span>
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg font-mono text-xs font-semibold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
+                    <span>2.5 months</span>
+                    <span>&rarr;</span>
+                    <span>1 month (60% Faster)</span>
+                  </span>
+                </div>
+                <div class="mt-3.5 w-full h-3 rounded-full bg-slate-200 dark:bg-slate-800/90 p-0.5">
+                  <div class="velocity-bar-fill velocity-bar-emerald h-full rounded-full bg-gradient-to-r from-emerald-500 via-emerald-400 to-sky-400" data-width="60%">
+                    <div class="bar-shimmer"></div>
+                    <span class="absolute -right-1 top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-white shadow-[0_0_12px_2px_rgba(52,211,153,0.95)]"></span>
+                  </div>
+                </div>
+                <p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  Cut control delivery timelines from <strong class="text-slate-800 dark:text-slate-200">2.5 months to 1 month</strong> by optimizing control execution &amp; project governance in <strong class="text-slate-800 dark:text-slate-200">Smartsheet</strong> at Target Corporation.
+                </p>
+              </div>
+
+              <!-- Velocity Item 2 -->
+              <div class="p-5 rounded-xl bg-slate-50 dark:bg-obsidian-950/75 border border-slate-200/80 dark:border-slate-800">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-heading font-semibold text-sm sm:text-base text-slate-900 dark:text-white">New-Hire Ramp-Up Time</span>
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg font-mono text-xs font-semibold bg-sky-500/15 text-sky-700 dark:text-sky-300 border border-sky-500/30">
+                    <span>4 weeks</span>
+                    <span>&rarr;</span>
+                    <span>2 weeks (50% Faster)</span>
+                  </span>
+                </div>
+                <div class="mt-3.5 w-full h-3 rounded-full bg-slate-200 dark:bg-slate-800/90 p-0.5">
+                  <div class="velocity-bar-fill velocity-bar-sky h-full rounded-full bg-gradient-to-r from-sky-500 via-sky-400 to-emerald-400" data-width="50%">
+                    <div class="bar-shimmer"></div>
+                    <span class="absolute -right-1 top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-white shadow-[0_0_12px_2px_rgba(56,189,248,0.95)]"></span>
+                  </div>
+                </div>
+                <p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  Cut new-hire ramp-up time by <strong class="text-slate-800 dark:text-slate-200">50% (4 weeks to 2 weeks)</strong> by authoring standardized onboarding &amp; testing playbooks in <strong class="text-slate-800 dark:text-slate-200">Confluence</strong> at Target Corporation.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Enterprise Delivery & Enablement (Animated Square Stat Boxes + Left-Indented Text) -->
+          <div class="print-light-card lg:col-span-5 spotlight-card p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-slate-900 via-obsidian-900 to-obsidian-950 text-white border border-sky-500/35 shadow-lg flex flex-col justify-between" style="--card-glow: rgba(56, 189, 248, 0.16);">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/15 border border-sky-500/30 text-sky-300 font-mono text-xs font-semibold">
+                <span>ENTERPRISE DELIVERY &amp; ENABLEMENT</span>
+              </div>
+              <h3 class="mt-4 font-heading font-bold text-xl sm:text-2xl text-white">
+                Quality, Remediation &amp; Team Scaling
+              </h3>
+
+              <div class="mt-6 space-y-4">
+                <!-- Item 1 -->
+                <div class="flex items-start gap-4">
+                  <div class="delivery-stat-box w-14 h-14 rounded-xl shrink-0 bg-emerald-500/15 border border-emerald-400/45 flex flex-col items-center justify-center text-center" style="--stat-glow: rgba(16, 185, 129, 0.48);">
+                    <span class="font-mono font-bold text-base text-emerald-300 leading-none">50%</span>
+                    <span class="font-mono text-[9px] font-semibold uppercase tracking-wider text-emerald-400/90 mt-1">YoY</span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    <strong class="text-white">Quality Lift:</strong> Reduced audit quality deficiencies by 50% year on year across 40 owned SOX ITGCs (Target Corporation).
+                  </p>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="flex items-start gap-4">
+                  <div class="delivery-stat-box w-14 h-14 rounded-xl shrink-0 bg-sky-500/15 border border-sky-400/45 flex flex-col items-center justify-center text-center" style="--stat-glow: rgba(56, 189, 248, 0.48); animation-delay: 0.45s;">
+                    <span class="font-mono font-bold text-base text-sky-300 leading-none">10</span>
+                    <span class="font-mono text-[9px] font-semibold uppercase tracking-wider text-sky-400/90 mt-1">Closed</span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    <strong class="text-white">Remediations Closed:</strong> Advised stakeholders on audit findings, driving 10 remediations to closure against milestones in Archer (Soci&eacute;t&eacute; G&eacute;n&eacute;rale).
+                  </p>
+                </div>
+
+                <!-- Item 3 (Revised Copy) -->
+                <div class="flex items-start gap-4">
+                  <div class="delivery-stat-box w-14 h-14 rounded-xl shrink-0 bg-sky-500/15 border border-sky-400/45 flex flex-col items-center justify-center text-center" style="--stat-glow: rgba(56, 189, 248, 0.48); animation-delay: 0.9s;">
+                    <span class="font-mono font-bold text-base text-sky-300 leading-none">6</span>
+                    <span class="font-mono text-[8.5px] font-semibold uppercase tracking-wider text-sky-400/90 mt-1">Mentored</span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    <strong class="text-white">Team Scaling &amp; Mentorship:</strong> Mentored 6 auditors via structured coaching and interviewed 10 candidates, onboarding 2 tech audit hires (Target Corporation).
+                  </p>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="flex items-start gap-4">
+                  <div class="delivery-stat-box w-14 h-14 rounded-xl shrink-0 bg-amber-500/15 border border-amber-400/45 flex flex-col items-center justify-center text-center" style="--stat-glow: rgba(245, 158, 11, 0.48); animation-delay: 1.35s;">
+                    <span class="font-mono font-bold text-base text-amber-300 leading-none">15</span>
+                    <span class="font-mono text-[8px] font-semibold uppercase tracking-wider text-amber-400/90 mt-1">Optimized</span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    <strong class="text-white">Processes Optimized:</strong> Analyzed 15 business processes across 10 departments to optimize IT and data operations (Macroscan Management Solutions).
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-slate-800 flex items-center justify-between text-xs font-mono text-slate-400">
+              <span>PROVEN DELIVERY TRACK RECORD</span>
+              <span class="text-sky-400">FORTUNE 50 &amp; BFSI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. INTERACTIVE CAREER EXPERIENCE TIMELINE (SCROLL-ILLUMINATED SPINE)
+         ========================================================================= -->
+    <section id="experience" class="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80 bg-slate-100/50 dark:bg-obsidian-900/35">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 reveal">
+          <div>
+            <div class="font-mono text-xs font-semibold uppercase tracking-widest text-sky-600 dark:text-sky-400">Career Progression</div>
+            <h2 class="mt-2 font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-slate-900 dark:text-white">
+              Professional Experience
+            </h2>
+            <p class="mt-2 text-slate-600 dark:text-slate-400">10 years of progressive leadership across Fortune 50 retail, global banking, IT risk advisory, and statutory assurance.</p>
+          </div>
+          <div class="print-hide flex items-center gap-2">
+            <button type="button" onclick="toggleAllExperience(true)" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold border border-slate-300 dark:border-slate-700 bg-white dark:bg-obsidian-900 text-slate-700 dark:text-slate-300 hover:border-emerald-500/50 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Expand All</button>
+            <button type="button" onclick="toggleAllExperience(false)" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold border border-slate-300 dark:border-slate-700 bg-white dark:bg-obsidian-900 text-slate-700 dark:text-slate-300 hover:border-emerald-500/50 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Collapse All</button>
+          </div>
+        </div>
+
+        <!-- Scroll-Illuminated Vertical Timeline -->
+        <div id="timeline-container" class="mt-10 relative pl-7 sm:pl-9 space-y-6">
+          <!-- Static Base Track -->
+          <div class="absolute left-[7px] top-2 bottom-2 w-[2px] bg-slate-300 dark:bg-slate-800 rounded-full" aria-hidden="true"></div>
+          <!-- Animated Scroll Fill Spine -->
+          <div id="timeline-spine" class="absolute left-[7px] top-2 w-[2px] h-0 bg-gradient-to-b from-emerald-500 via-sky-500 to-amber-500 rounded-full shadow-[0_0_12px_rgba(16,185,129,0.65)] transition-[height] duration-150 ease-out" aria-hidden="true"></div>
+
+          <!-- Role 1: Target Corporation (Expanded by Default) -->
+          <article class="relative reveal experience-card">
+            <span class="timeline-radar absolute -left-[28px] sm:-left-[36px] top-7 w-4 h-4 rounded-full bg-emerald-500 text-emerald-400 ring-4 ring-slate-50 dark:ring-obsidian-950"></span>
+            <div class="sheen-card spotlight-card p-6 sm:p-7 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/45 shadow-sm">
+              <div class="sheen-layer"></div>
+              <button type="button" onclick="toggleExpItem(this)" class="w-full text-left flex flex-col md:flex-row md:items-center justify-between gap-2 focus:outline-none">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="font-heading font-bold text-lg sm:text-xl text-slate-900 dark:text-white">TARGET CORPORATION (FORTUNE 50)</h3>
+                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">Fortune 50 Retail</span>
+                  </div>
+                  <p class="mt-1 font-medium text-sm sm:text-base text-sky-600 dark:text-sky-400">Senior Auditor &ndash; Technology</p>
+                  <div class="mt-2 flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md font-mono text-[10px] font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">Quarterly Award 2025</span>
+                    <span class="px-2 py-0.5 rounded-md font-mono text-[10px] font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">Lead Award 2024</span>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3 md:text-right">
+                  <div>
+                    <div class="font-mono text-xs font-semibold text-slate-800 dark:text-slate-200">Jan 2024 &ndash; May 2026</div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400">Bangalore, India</div>
+                  </div>
+                  <svg class="exp-chevron w-5 h-5 text-slate-400 transition-transform duration-300 rotate-180 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+              <div class="accordion-content open">
+                <div class="accordion-inner">
+                  <div class="mt-5 pt-5 border-t border-slate-200/80 dark:border-slate-800">
+                    <ul class="space-y-2.5 text-sm sm:text-[15px] text-slate-600 dark:text-slate-300 list-disc pl-5 marker:text-emerald-500">
+                      <li>Owned program management across 40 SOX ITGCs, reducing audit quality deficiencies by <strong class="text-slate-900 dark:text-white">50% year on year</strong>.</li>
+                      <li>Optimized control execution &amp; project governance in Smartsheet, cutting delivery timeline from <strong class="text-slate-900 dark:text-white">2.5 months to 1 month</strong>.</li>
+                      <li>Delivered 5 enterprise IT infrastructure audits spanning <strong class="text-slate-900 dark:text-white">1,900 stores</strong>, protecting system uptime and reliability.</li>
+                      <li>Partnered with first and second-line teams to validate 6 control remediations, confirming IT risk mitigation.</li>
+                      <li>Authored onboarding / testing playbooks in Confluence, cutting new hire ramp-up time from <strong class="text-slate-900 dark:text-white">4 weeks to 2 weeks</strong>.</li>
+                      <li>Mentored 6 auditors through structured feedback cycles and coaching, improving technology audit proficiency.</li>
+                      <li>Interviewed 10 candidates for tech audit roles, onboarding 2 successful hires and expanding team capacity.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 2: Société Générale -->
+          <article class="relative reveal experience-card">
+            <span class="timeline-radar absolute -left-[28px] sm:-left-[36px] top-7 w-4 h-4 rounded-full bg-sky-500 text-sky-400 ring-4 ring-slate-50 dark:ring-obsidian-950"></span>
+            <div class="sheen-card spotlight-card p-6 sm:p-7 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500/45 shadow-sm" style="--card-glow: rgba(56, 189, 248, 0.14);">
+              <div class="sheen-layer"></div>
+              <button type="button" onclick="toggleExpItem(this)" class="w-full text-left flex flex-col md:flex-row md:items-center justify-between gap-2 focus:outline-none">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="font-heading font-bold text-lg sm:text-xl text-slate-900 dark:text-white">SOCI&Eacute;T&Eacute; G&Eacute;N&Eacute;RALE GLOBAL SOLUTION CENTRE</h3>
+                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/25">Global Banking</span>
+                  </div>
+                  <p class="mt-1 font-medium text-sm sm:text-base text-sky-600 dark:text-sky-400">Lead Auditor &ndash; Information Systems</p>
+                  <div class="mt-2 flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md font-mono text-[10px] font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">Spot Award 2023</span>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3 md:text-right">
+                  <div>
+                    <div class="font-mono text-xs font-semibold text-slate-800 dark:text-slate-200">Jul 2022 &ndash; Jun 2023</div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400">Bangalore, India</div>
+                  </div>
+                  <svg class="exp-chevron w-5 h-5 text-slate-400 transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+              <div class="accordion-content">
+                <div class="accordion-inner">
+                  <div class="mt-5 pt-5 border-t border-slate-200/80 dark:border-slate-800">
+                    <ul class="space-y-2.5 text-sm sm:text-[15px] text-slate-600 dark:text-slate-300 list-disc pl-5 marker:text-sky-500">
+                      <li>Evaluated 6 operations teams and IT projects, authoring SG's annual IT risk reports for specific business units.</li>
+                      <li>Led 3 technology audits for critical European &amp; APAC application deployments, safeguarding regional stability.</li>
+                      <li>Analyzed ServiceNow datasets in Spotfire, uncovering hidden control anomalies and emerging threat indicators.</li>
+                      <li>Advised stakeholders on audit findings, driving 10 remediations to closure against milestones in Archer.</li>
+                      <li>Executed control testing for <strong class="text-slate-900 dark:text-white">25 business-critical applications</strong>, reporting on system integrity and cyber resilience.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 3: Macroscan Management Solutions -->
+          <article class="relative reveal experience-card">
+            <span class="absolute -left-[28px] sm:-left-[36px] top-7 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-obsidian-950"></span>
+            <div class="sheen-card spotlight-card p-6 sm:p-7 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 hover:border-slate-400/50 shadow-sm">
+              <div class="sheen-layer"></div>
+              <button type="button" onclick="toggleExpItem(this)" class="w-full text-left flex flex-col md:flex-row md:items-center justify-between gap-2 focus:outline-none">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="font-heading font-bold text-lg sm:text-xl text-slate-900 dark:text-white">MACROSCAN MANAGEMENT SOLUTIONS</h3>
+                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">IT Risk Advisory</span>
+                  </div>
+                  <p class="mt-1 font-medium text-sm sm:text-base text-sky-600 dark:text-sky-400">Senior Consultant &ndash; IT Risk Advisory</p>
+                </div>
+                <div class="flex items-center gap-3 md:text-right">
+                  <div>
+                    <div class="font-mono text-xs font-semibold text-slate-800 dark:text-slate-200">May 2020 &ndash; May 2022</div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400">Kerala, India</div>
+                  </div>
+                  <svg class="exp-chevron w-5 h-5 text-slate-400 transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+              <div class="accordion-content">
+                <div class="accordion-inner">
+                  <div class="mt-5 pt-5 border-t border-slate-200/80 dark:border-slate-800">
+                    <ul class="space-y-2.5 text-sm sm:text-[15px] text-slate-600 dark:text-slate-300 list-disc pl-5 marker:text-slate-400">
+                      <li>Led a <strong class="text-slate-900 dark:text-white">6-member cross-functional team</strong> on IT security assurance engagement for India's top Gold Finance NBFC.</li>
+                      <li>Orchestrated 7 IT audits &amp; 2 cybersecurity reviews against applicable laws, strengthening compliance posture.</li>
+                      <li>Executed ERP migration audit for regional SFB, certifying system readiness prior to go-live under tight schedules.</li>
+                      <li>Analyzed <strong class="text-slate-900 dark:text-white">15 business processes across 10 departments</strong>, optimizing IT and data use in business operations.</li>
+                      <li>Presented audit findings at 5 IT steering committee meetings, accelerating mitigation and risk remediations.</li>
+                      <li>Identified legacy infrastructure vulnerabilities using Nessus, exposing IT security gaps ahead of IT revamp.</li>
+                      <li>Directed penetration testing for <strong class="text-slate-900 dark:text-white">10 web/mobile applications</strong>, validating PoCs and relevant business impact.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 4: V Venugopalan and Associates -->
+          <article class="relative reveal experience-card">
+            <span class="absolute -left-[28px] sm:-left-[36px] top-7 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-obsidian-950"></span>
+            <div class="sheen-card spotlight-card p-6 sm:p-7 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 hover:border-slate-400/50 shadow-sm">
+              <div class="sheen-layer"></div>
+              <button type="button" onclick="toggleExpItem(this)" class="w-full text-left flex flex-col md:flex-row md:items-center justify-between gap-2 focus:outline-none">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="font-heading font-bold text-lg sm:text-xl text-slate-900 dark:text-white">V VENUGOPALAN AND ASSOCIATES</h3>
+                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">External Audit &amp; Assurance</span>
+                  </div>
+                  <p class="mt-1 font-medium text-sm sm:text-base text-sky-600 dark:text-sky-400">Audit Manager &amp; Audit Associate</p>
+                </div>
+                <div class="flex items-center gap-3 md:text-right">
+                  <div>
+                    <div class="font-mono text-xs font-semibold text-slate-800 dark:text-slate-200">Dec 2014 &ndash; Feb 2020</div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400">Kerala, India</div>
+                  </div>
+                  <svg class="exp-chevron w-5 h-5 text-slate-400 transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+              <div class="accordion-content">
+                <div class="accordion-inner">
+                  <div class="mt-5 pt-5 border-t border-slate-200/80 dark:border-slate-800">
+                    <div class="mb-4 flex flex-wrap gap-2">
+                      <span class="px-2.5 py-1 rounded-lg font-mono text-xs font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">Audit Manager: Dec 2018 &ndash; Feb 2020</span>
+                      <span class="px-2.5 py-1 rounded-lg font-mono text-xs font-medium bg-slate-100 dark:bg-obsidian-850 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">Audit Associate: Dec 2014 &ndash; Nov 2017</span>
+                    </div>
+                    <ul class="space-y-2.5 text-sm sm:text-[15px] text-slate-600 dark:text-slate-300 list-disc pl-5 marker:text-slate-400">
+                      <li>Led a team of 5 certified auditors in 3 nationalized bank audits, delivering audit reports under tight deadlines.</li>
+                      <li>Managed a team of <strong class="text-slate-900 dark:text-white">30 associates across 100 client assurance portfolios</strong>, sustaining audit quality standards.</li>
+                      <li>Executed 40 regulatory compliance engagements (6 industries), remediating gaps for statutory adherence.</li>
+                      <li>Spearheaded comprehensive employee training programme, offering continuous mentorship in the profession.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. INTERACTIVE INFORMATION SECURITY ASSURANCE PORTFOLIO (14 ENGAGEMENTS)
+         ========================================================================= -->
+    <section id="portfolio" class="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal">
+          <div class="font-mono text-xs font-semibold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">Proven Engagement Track Record</div>
+          <h2 class="mt-2 font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-slate-900 dark:text-white">
+            Information Security Assurance Portfolio
+          </h2>
+          <p class="mt-2 text-slate-600 dark:text-slate-400 max-w-2xl">
+            14 high-impact technology risk, cybersecurity, and regulatory assurance engagements across Retail, BFSI, and Healthcare.
+          </p>
+        </div>
+
+        <!-- Filter Tabs + Search -->
+        <div id="portfolio-controls" class="mt-8 flex flex-col lg:flex-row lg:items-center justify-between gap-4 reveal">
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Portfolio by Industry">
+            <button type="button" data-filter="all" class="portfolio-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 text-white shadow-sm transition-all">
+              All (14)
+            </button>
+            <button type="button" data-filter="retail" class="portfolio-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-obsidian-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/50 transition-all">
+              Retail / E-Commerce (6)
+            </button>
+            <button type="button" data-filter="bfsi" class="portfolio-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-obsidian-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-sky-500/50 transition-all">
+              BFSI (6)
+            </button>
+            <button type="button" data-filter="healthcare" class="portfolio-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-obsidian-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-amber-500/50 transition-all">
+              Healthcare (2)
+            </button>
+          </div>
+
+          <div class="relative w-full lg:w-72">
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input type="text" id="portfolio-search" placeholder="Search NIST, SWIFT, GDPR, SOX..." class="w-full pl-10 pr-4 py-2.5 rounded-xl text-sm bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 focus:border-emerald-500 transition-all" />
+          </div>
+        </div>
+
+        <!-- Dynamic Portfolio Grid -->
+        <div id="portfolio-grid" class="print-grid-2 mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"></div>
+
+        <!-- Empty Search State -->
+        <div id="portfolio-empty" class="hidden mt-8 p-10 text-center rounded-2xl border border-dashed border-slate-300 dark:border-slate-700">
+          <p class="text-slate-600 dark:text-slate-400 text-sm">No engagements matched your search criteria.</p>
+          <button type="button" onclick="resetPortfolioFilter()" class="mt-3 px-4 py-2 rounded-lg text-xs font-semibold bg-emerald-600 text-white">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7A. GLOBAL REGULATORY FOOTPRINT (DEDICATED SECTION)
+         ========================================================================= -->
+    <section id="regulatory" class="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80 bg-slate-100/50 dark:bg-obsidian-900/35">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 reveal">
+          <div>
+            <div class="flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+              <span>Jurisdictional Reach &amp; Compliance</span>
+            </div>
+            <h2 class="mt-2 font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-slate-900 dark:text-white">
+              Global Regulatory Footprint
+            </h2>
+          </div>
+          <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-emerald-700 dark:text-emerald-300 font-mono text-xs font-semibold self-start lg:self-auto">
+            <span>4 Regulatory Jurisdictions: US &bull; EU &bull; APAC &bull; Global</span>
+          </div>
+        </div>
+
+        <div class="print-grid-4 mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 reveal">
+          <button type="button" onclick="filterByRegion('US')" class="sheen-card spotlight-card text-left p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-emerald-500/30 hover:border-emerald-400 shadow-sm group hover:-translate-y-1">
+            <div class="sheen-layer"></div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-500 dark:text-slate-400">UNITED STATES</span>
+              <span class="px-2.5 py-0.5 rounded-md font-mono text-xs font-semibold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300">US</span>
+            </div>
+            <div class="mt-2 font-heading font-bold text-base text-slate-900 dark:text-white group-hover:text-emerald-500 transition-colors">NIST &bull; GLBA &bull; SOX</div>
+            <div class="print-hide mt-2 font-mono text-[11px] text-emerald-600 dark:text-emerald-400">Inspect US Engagements &rarr;</div>
+          </button>
+
+          <button type="button" onclick="filterByRegion('EU')" class="sheen-card spotlight-card text-left p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-sky-500/30 hover:border-sky-400 shadow-sm group hover:-translate-y-1" style="--card-glow: rgba(56, 189, 248, 0.16);">
+            <div class="sheen-layer"></div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-500 dark:text-slate-400">EUROPE</span>
+              <span class="px-2.5 py-0.5 rounded-md font-mono text-xs font-semibold bg-sky-500/15 text-sky-700 dark:text-sky-300">EU</span>
+            </div>
+            <div class="mt-2 font-heading font-bold text-base text-slate-900 dark:text-white group-hover:text-sky-500 transition-colors">GDPR &bull; ECB</div>
+            <div class="print-hide mt-2 font-mono text-[11px] text-sky-600 dark:text-sky-400">Inspect EU Engagements &rarr;</div>
+          </button>
+
+          <button type="button" onclick="filterByRegion('APAC')" class="sheen-card spotlight-card text-left p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-amber-500/30 hover:border-amber-400 shadow-sm group hover:-translate-y-1" style="--card-glow: rgba(245, 158, 11, 0.16);">
+            <div class="sheen-layer"></div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-500 dark:text-slate-400">ASIA-PACIFIC</span>
+              <span class="px-2.5 py-0.5 rounded-md font-mono text-xs font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-300">APAC</span>
+            </div>
+            <div class="mt-2 font-heading font-bold text-base text-slate-900 dark:text-white group-hover:text-amber-500 transition-colors">MAS &bull; RBI</div>
+            <div class="print-hide mt-2 font-mono text-[11px] text-amber-600 dark:text-amber-400">Inspect APAC Engagements &rarr;</div>
+          </button>
+
+          <button type="button" onclick="filterByRegion('INTL')" class="sheen-card spotlight-card text-left p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-300 dark:border-slate-700 hover:border-slate-400 shadow-sm group hover:-translate-y-1">
+            <div class="sheen-layer"></div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-500 dark:text-slate-400">GLOBAL</span>
+              <span class="px-2.5 py-0.5 rounded-md font-mono text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">INTL</span>
+            </div>
+            <div class="mt-2 font-heading font-bold text-base text-slate-900 dark:text-white group-hover:text-emerald-500 transition-colors">ISO 27001</div>
+            <div class="print-hide mt-2 font-mono text-[11px] text-slate-600 dark:text-slate-400">Inspect Global Standards &rarr;</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7B. TECHNICAL STACK & TOOLS (SEPARATE DEDICATED SECTION)
+         ========================================================================= -->
+    <section id="skills" class="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 reveal">
+          <div>
+            <div class="font-mono text-xs font-semibold uppercase tracking-widest text-sky-600 dark:text-sky-400">Capabilities &amp; Ecosystem</div>
+            <h2 class="mt-2 font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-slate-900 dark:text-white">
+              Technical Stack &amp; Tools
+            </h2>
+          </div>
+          <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-sky-500/10 border border-sky-500/25 text-sky-700 dark:text-sky-300 font-mono text-xs font-semibold self-start lg:self-auto">
+            <span>6 Core Technology &amp; Assurance Domains</span>
+          </div>
+        </div>
+
+        <div class="print-grid-3 mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 reveal">
+          <div class="sheen-card spotlight-card p-6 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:-translate-y-1">
+            <div class="sheen-layer"></div>
+            <h3 class="font-heading font-bold text-base text-slate-900 dark:text-white">GRC Platforms</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">Archer</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">LogicGate</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">ServiceNow</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">CyberArk</span>
+            </div>
+          </div>
+
+          <div class="sheen-card spotlight-card p-6 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:-translate-y-1">
+            <div class="sheen-layer"></div>
+            <h3 class="font-heading font-bold text-base text-slate-900 dark:text-white">Data Analytics</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">Greenfield</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">Spotfire</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">Alteryx</span>
+            </div>
+          </div>
+
+          <div class="sheen-card spotlight-card p-6 rounded-2xl bg-white dark:bg-obsidian-900 border border-emerald-500/35 shadow-sm hover:-translate-y-1">
+            <div class="sheen-layer"></div>
+            <h3 class="font-heading font-bold text-base text-slate-900 dark:text-white">AI &amp; Automation</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">Claude AI</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">ChatGPT (Enterprise)</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">MS Copilot</span>
+            </div>
+          </div>
+
+          <div class="sheen-card spotlight-card p-6 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:-translate-y-1">
+            <div class="sheen-layer"></div>
+            <h3 class="font-heading font-bold text-base text-slate-900 dark:text-white">VAPT</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">Tenable Nessus</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">OWASP ZAP</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">Metasploit</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">Burp Suite</span>
+            </div>
+          </div>
+
+          <div class="sheen-card spotlight-card p-6 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:-translate-y-1">
+            <div class="sheen-layer"></div>
+            <h3 class="font-heading font-bold text-base text-slate-900 dark:text-white">Productivity</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">Confluence</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">Smartsheet</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">Workday</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">Slack</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-slate-100 dark:bg-obsidian-950 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">Microsoft 365 Suite</span>
+            </div>
+          </div>
+
+          <div class="sheen-card spotlight-card p-6 rounded-2xl bg-white dark:bg-obsidian-900 border border-sky-500/35 shadow-sm hover:-translate-y-1" style="--card-glow: rgba(56, 189, 248, 0.14);">
+            <div class="sheen-layer"></div>
+            <h3 class="font-heading font-bold text-base text-slate-900 dark:text-white">Frameworks</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/25">NIST</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/25">ISO 27001</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/25">GDPR</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/25">MAS</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/25">GLBA</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/25">SOX ITGC</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/25">RBI Directives</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         8. 8-CREDENTIAL MATRIX (REFERENCE SUB-SECTION SPLIT), RECOGNITION & INITIATIVES
+         ========================================================================= -->
+    <section id="credentials" class="py-16 sm:py-20 border-t border-slate-200/80 dark:border-slate-800/80 bg-slate-100/50 dark:bg-obsidian-900/35">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 reveal">
+          <div>
+            <div class="font-mono text-xs font-semibold uppercase tracking-widest text-amber-600 dark:text-amber-400">8 Global Credentials &amp; Honors</div>
+            <h2 class="mt-2 font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-slate-900 dark:text-white">
+              Credentials, Recognition &amp; Initiatives
+            </h2>
+          </div>
+
+          <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-emerald-700 dark:text-emerald-300 font-mono text-xs font-semibold self-start lg:self-auto">
+            <span>8 Global Credentials: 6 Security &amp; AI Audit + 2 Chartered Accountancy</span>
+          </div>
+        </div>
+
+        <!-- Subsection 1: Professional Certifications (6 Security, Cloud & AI Audit) -->
+        <div class="mt-8 reveal">
+          <h3 class="font-heading font-semibold text-xs sm:text-sm uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">
+            Professional Certifications (6 Security, Cloud &amp; AI Audit)
+          </h3>
+          <div class="print-grid-3 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-emerald-500/40 shadow-sm hover:-translate-y-1">
+              <div class="sheen-layer"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono font-bold text-lg text-emerald-600 dark:text-emerald-400">AAIA</span>
+                <span class="px-2 py-0.5 rounded font-mono text-[11px] font-semibold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300">2026</span>
+              </div>
+              <div class="mt-2 font-heading font-semibold text-sm text-slate-900 dark:text-white">Advanced in AI Audit</div>
+              <div class="mt-1 font-mono text-xs text-slate-500 dark:text-slate-400">ISACA &bull; US</div>
+            </div>
+
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-emerald-500/40 shadow-sm hover:-translate-y-1">
+              <div class="sheen-layer"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono font-bold text-lg text-emerald-600 dark:text-emerald-400">AAISM</span>
+                <span class="px-2 py-0.5 rounded font-mono text-[11px] font-semibold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300">2026</span>
+              </div>
+              <div class="mt-2 font-heading font-semibold text-sm text-slate-900 dark:text-white">Advanced in AI Security Management</div>
+              <div class="mt-1 font-mono text-xs text-slate-500 dark:text-slate-400">ISACA &bull; US</div>
+            </div>
+
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-sky-500/40 shadow-sm hover:-translate-y-1" style="--card-glow: rgba(56, 189, 248, 0.16);">
+              <div class="sheen-layer"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono font-bold text-lg text-sky-600 dark:text-sky-400">CISM</span>
+                <span class="px-2 py-0.5 rounded font-mono text-[11px] font-semibold bg-sky-500/15 text-sky-700 dark:text-sky-300">2026</span>
+              </div>
+              <div class="mt-2 font-heading font-semibold text-sm text-slate-900 dark:text-white">Certified Information Security Manager</div>
+              <div class="mt-1 font-mono text-xs text-slate-500 dark:text-slate-400">ISACA &bull; US</div>
+            </div>
+
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-sky-500/35 shadow-sm hover:-translate-y-1" style="--card-glow: rgba(56, 189, 248, 0.16);">
+              <div class="sheen-layer"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono font-bold text-lg text-sky-600 dark:text-sky-400">CCSP</span>
+                <span class="font-mono text-xs text-slate-500 dark:text-slate-400">2024</span>
+              </div>
+              <div class="mt-2 font-heading font-semibold text-sm text-slate-900 dark:text-white">Certified Cloud Security Professional</div>
+              <div class="mt-1 font-mono text-xs text-slate-500 dark:text-slate-400">ISC2 &bull; US</div>
+            </div>
+
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-sky-500/35 shadow-sm hover:-translate-y-1" style="--card-glow: rgba(56, 189, 248, 0.16);">
+              <div class="sheen-layer"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono font-bold text-lg text-sky-600 dark:text-sky-400">CISSP</span>
+                <span class="font-mono text-xs text-slate-500 dark:text-slate-400">2022</span>
+              </div>
+              <div class="mt-2 font-heading font-semibold text-sm text-slate-900 dark:text-white">Certified Information Systems Security Professional</div>
+              <div class="mt-1 font-mono text-xs text-slate-500 dark:text-slate-400">ISC2 &bull; US</div>
+            </div>
+
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-amber-500/35 shadow-sm hover:-translate-y-1" style="--card-glow: rgba(245, 158, 11, 0.16);">
+              <div class="sheen-layer"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono font-bold text-lg text-amber-600 dark:text-amber-400">CISA</span>
+                <span class="font-mono text-xs text-slate-500 dark:text-slate-400">2020</span>
+              </div>
+              <div class="mt-2 font-heading font-semibold text-sm text-slate-900 dark:text-white">Certified Information Systems Auditor</div>
+              <div class="mt-1 font-mono text-xs text-slate-500 dark:text-slate-400">ISACA &bull; US</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subsection 2: Chartered Accountancy Qualifications -->
+        <div class="mt-10 pt-8 border-t border-slate-200/70 dark:border-slate-800/70 reveal">
+          <h3 class="font-heading font-semibold text-xs sm:text-sm uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">
+            Chartered Accountancy Qualifications
+          </h3>
+          <div class="print-grid-2 grid md:grid-cols-2 gap-4">
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-amber-500/35 shadow-sm hover:-translate-y-1" style="--card-glow: rgba(245, 158, 11, 0.16);">
+              <div class="sheen-layer"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono font-bold text-lg text-amber-600 dark:text-amber-400">ACCA</span>
+                <span class="font-mono text-xs text-slate-500 dark:text-slate-400">UK</span>
+              </div>
+              <div class="mt-2 font-heading font-semibold text-sm text-slate-900 dark:text-white">Chartered Certified Accountant</div>
+              <div class="mt-1 font-mono text-xs text-slate-500 dark:text-slate-400">ACCA &bull; Apr 2019 &ndash; Mar 2020</div>
+            </div>
+
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-amber-500/35 shadow-sm hover:-translate-y-1" style="--card-glow: rgba(245, 158, 11, 0.16);">
+              <div class="sheen-layer"></div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono font-bold text-lg text-amber-600 dark:text-amber-400">CA</span>
+                <span class="font-mono text-xs text-slate-500 dark:text-slate-400">India</span>
+              </div>
+              <div class="mt-2 font-heading font-semibold text-sm text-slate-900 dark:text-white">Chartered Accountant</div>
+              <div class="mt-1 font-mono text-xs text-slate-500 dark:text-slate-400">ICAI &bull; Apr 2013 &ndash; Nov 2018</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subsection 3: Awards & Recognition -->
+        <div class="mt-10 pt-8 border-t border-slate-200/70 dark:border-slate-800/70 reveal">
+          <h3 class="font-heading font-semibold text-xs sm:text-sm uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">
+            Awards &amp; Recognition
+          </h3>
+          <div class="print-grid-3 grid md:grid-cols-3 gap-4">
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-amber-500/35 shadow-sm hover:-translate-y-1" style="--card-glow: rgba(245, 158, 11, 0.16);">
+              <div class="sheen-layer"></div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-heading font-bold text-base text-slate-900 dark:text-white">Quarterly Award</span>
+                <span class="px-2.5 py-0.5 rounded-full font-mono text-[11px] font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-300 shrink-0">Target, 2025</span>
+              </div>
+              <p class="mt-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                For establishing control testing processes and audit quality standards.
+              </p>
+            </div>
+
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-amber-500/35 shadow-sm hover:-translate-y-1" style="--card-glow: rgba(245, 158, 11, 0.16);">
+              <div class="sheen-layer"></div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-heading font-bold text-base text-slate-900 dark:text-white">Lead Award</span>
+                <span class="px-2.5 py-0.5 rounded-full font-mono text-[11px] font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-300 shrink-0">Target, 2024</span>
+              </div>
+              <p class="mt-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                For individual excellence and team enablement through active mentoring.
+              </p>
+            </div>
+
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-amber-500/35 shadow-sm hover:-translate-y-1" style="--card-glow: rgba(245, 158, 11, 0.16);">
+              <div class="sheen-layer"></div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-heading font-bold text-base text-slate-900 dark:text-white">Spot Award</span>
+                <span class="px-2.5 py-0.5 rounded-full font-mono text-[11px] font-semibold bg-amber-500/15 text-amber-700 dark:text-amber-300 shrink-0">SocGen, 2023</span>
+              </div>
+              <p class="mt-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                For strong team spirit and cross-team collaboration on key deliverables.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subsection 4: Community & Corporate Initiatives (Stacked in Landscape Below Awards) -->
+        <div class="mt-10 pt-8 border-t border-slate-200/70 dark:border-slate-800/70 reveal">
+          <h3 class="font-heading font-semibold text-xs sm:text-sm uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">
+            Community &amp; Corporate Initiatives
+          </h3>
+          <div class="print-grid-2 grid md:grid-cols-2 gap-4">
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/40 shadow-sm flex items-start gap-4 hover:-translate-y-1">
+              <div class="sheen-layer"></div>
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/25 flex items-center justify-center text-emerald-600 dark:text-emerald-400 shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                </svg>
+              </div>
+              <div>
+                <div class="font-heading font-bold text-sm sm:text-base text-slate-900 dark:text-white">ERT Champion</div>
+                <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Certified lifesaver for fire safety, life support, emergency roles and responsibilities.</p>
+              </div>
+            </div>
+
+            <div class="sheen-card spotlight-card p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500/40 shadow-sm flex items-start gap-4 hover:-translate-y-1" style="--card-glow: rgba(56, 189, 248, 0.14);">
+              <div class="sheen-layer"></div>
+              <div class="w-10 h-10 rounded-xl bg-sky-500/10 border border-sky-500/25 flex items-center justify-center text-sky-600 dark:text-sky-400 shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                </svg>
+              </div>
+              <div>
+                <div class="font-heading font-bold text-sm sm:text-base text-slate-900 dark:text-white">CSR Activities</div>
+                <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Active participant in Corporate Social Responsibility activities throughout career.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         9. RECRUITER QUICK-CONNECT HUB
+         ========================================================================= -->
+    <section id="contact" class="py-16 sm:py-24 border-t border-slate-200/80 dark:border-slate-800/80 bg-slate-100/50 dark:bg-obsidian-900/45">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal">
+          <div class="font-mono text-xs font-semibold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">Direct Outreach</div>
+          <h2 class="mt-2 font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-slate-900 dark:text-white">
+            Executive Contact &amp; Recruiter Quick-Connect
+          </h2>
+          <p class="mt-2 text-slate-600 dark:text-slate-400 max-w-2xl">
+            Available for Technology Risk, Cybersecurity Assurance, Internal Audit, and AI Governance leadership roles in Bangalore and globally.
+          </p>
+        </div>
+
+        <div class="mt-8 grid lg:grid-cols-12 gap-6 reveal">
+          <!-- Direct Contact Cards -->
+          <div class="print-contact-grid lg:col-span-5 space-y-4">
+            <div class="print-card-avoid p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-emerald-500/35 shadow-sm flex items-center gap-4">
+              <div class="relative w-16 h-16 rounded-full p-[2px] bg-gradient-to-br from-emerald-500 to-sky-500 shrink-0">
+                <img
+                  src="./profile.jpg"
+                  alt="Mithun Manohar"
+                  class="profile-photo-img w-full h-full rounded-full object-cover object-top bg-obsidian-950"
+                />
+                <div class="profile-fallback hidden w-full h-full rounded-full bg-obsidian-950 border border-emerald-500/30 flex items-center justify-center font-heading font-extrabold text-lg tracking-tight text-emerald-400">
+                  MM
+                </div>
+                <span class="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-obsidian-900"></span>
+              </div>
+              <div class="min-w-0">
+                <div class="font-heading font-bold text-base text-slate-900 dark:text-white truncate">Mithun Manohar</div>
+                <div class="font-mono text-[11px] text-emerald-600 dark:text-emerald-400 truncate">CA &bull; ACCA &bull; CISA &bull; CISSP &bull; CISM &bull; CCSP &bull; AAIA &bull; AAISM</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Bangalore, India &bull; 2027 Ready</div>
+              </div>
+            </div>
+
+            <div class="print-card-avoid p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
+              <div class="min-w-0">
+                <div class="font-mono text-xs text-slate-500 dark:text-slate-400">EMAIL</div>
+                <a href="mailto:mith.mm888@gmail.com" class="mt-1 block font-medium text-sm sm:text-base text-slate-900 dark:text-white truncate hover:text-emerald-600 dark:hover:text-emerald-400">
+                  mith.mm888@gmail.com
+                </a>
+              </div>
+              <button type="button" onclick="copyToClipboard('mith.mm888@gmail.com', 'Copied! mith.mm888@gmail.com')" class="print-hide px-3 py-2 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-obsidian-950 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-emerald-500/50 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors shrink-0">
+                Copy
+              </button>
+            </div>
+
+            <div class="print-card-avoid p-5 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
+              <div>
+                <div class="font-mono text-xs text-slate-500 dark:text-slate-400">PHONE</div>
+                <a href="tel:+918075543197" class="mt-1 block font-mono font-medium text-sm sm:text-base text-slate-900 dark:text-white hover:text-emerald-600 dark:hover:text-emerald-400">
+                  +91 8075543197
+                </a>
+              </div>
+              <button type="button" onclick="copyToClipboard('+91 8075543197', 'Copied! +91 8075543197')" class="print-hide px-3 py-2 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-obsidian-950 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-emerald-500/50 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors shrink-0">
+                Copy
+              </button>
+            </div>
+
+            <div class="print-light-card print-card-avoid p-5 rounded-2xl bg-sky-600 text-white border border-sky-500/35 flex items-center justify-between gap-3 shadow-md">
+              <a href="https://www.linkedin.com/in/mithun888/" target="_blank" rel="noopener noreferrer" class="min-w-0 flex-1 hover:underline">
+                <div class="font-mono text-xs text-sky-100">PROFESSIONAL NETWORK</div>
+                <div class="mt-1 font-heading font-bold text-base truncate">linkedin.com/in/mithun888</div>
+              </a>
+              <button type="button" onclick="copyToClipboard('https://www.linkedin.com/in/mithun888/', 'Copied! linkedin.com/in/mithun888')" class="print-hide px-3 py-2 rounded-lg text-xs font-semibold bg-white/15 hover:bg-white/25 border border-white/25 text-white transition-colors shrink-0">
+                Copy
+              </button>
+            </div>
+          </div>
+
+          <!-- Quick-Compose Recruiter Inquiry Form -->
+          <div id="quick-compose-card" class="lg:col-span-7 p-6 sm:p-8 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white">Quick-Compose Recruiter Inquiry</h3>
+            <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+              Pre-fills your email client with a structured message or copies the outreach note directly to your clipboard.
+            </p>
+
+            <form onsubmit="handleMailtoSubmit(event)" class="mt-6 space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="recruiter-name" class="block text-xs font-mono font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1.5">Your Name</label>
+                  <input type="text" id="recruiter-name" required placeholder="e.g., Sarah Jenkins" class="w-full px-4 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-obsidian-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 focus:border-emerald-500" />
+                </div>
+                <div>
+                  <label for="company-role" class="block text-xs font-mono font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1.5">Company / Target Role</label>
+                  <input type="text" id="company-role" required placeholder="e.g., VP Technology Risk, Global Bank" class="w-full px-4 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-obsidian-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 focus:border-emerald-500" />
+                </div>
+              </div>
+
+              <div>
+                <label for="inquiry-message" class="block text-xs font-mono font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1.5">Message</label>
+                <textarea id="inquiry-message" rows="4" required placeholder="Share role details, location, or preferred interview times..." class="w-full px-4 py-3 rounded-xl text-sm bg-slate-50 dark:bg-obsidian-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 focus:border-emerald-500"></textarea>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <button type="submit" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-md shadow-emerald-600/20 transition-all hover:-translate-y-0.5">
+                  <span>Open in Email Client</span>
+                </button>
+                <button type="button" onclick="copyOutreachNote()" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-obsidian-950 text-slate-700 dark:text-slate-300 hover:border-sky-500/60 hover:text-sky-600 dark:hover:text-sky-400 transition-all hover:-translate-y-0.5">
+                  <span>Copy Note</span>
+                </button>
+                <button type="button" title="Print or Save as PDF (Ctrl+P / Cmd+P)" class="save-pdf-btn inline-flex items-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-obsidian-950 text-slate-700 dark:text-slate-300 hover:border-amber-500/60 hover:text-amber-600 dark:hover:text-amber-400 transition-all hover:-translate-y-0.5">
+                  <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0110.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0l.229 2.523a1.125 1.125 0 01-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0021 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 00-1.913-.247M6.34 18H5.25A2.25 2.25 0 013 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 011.913-.247m10.5 0a48.536 48.536 0 00-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5zm-3 0h.008v.008H15V10.5z" />
+                  </svg>
+                  <span>Save PDF</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-obsidian-950 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+      <div>
+        <span class="font-heading font-bold text-slate-800 dark:text-slate-200">Mithun Manohar</span>
+        <span class="mx-2">&bull;</span>
+        <span>Enterprise Technology Risk, Cyber Assurance &amp; AI Governance</span>
+      </div>
+      <div class="font-mono">
+        8 Global Credentials &bull; 10 Years Experience &bull; Bangalore, India
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       MODAL: EXECUTIVE CASE BRIEF MODAL
+       ========================================================================= -->
+  <div id="case-modal" class="fixed inset-0 z-[80] hidden items-center justify-center p-4 bg-obsidian-950/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="Executive Case Brief">
+    <div class="w-full max-w-lg rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-700/80 shadow-2xl overflow-hidden">
+      <div class="p-6 sm:p-7">
+        <div class="flex items-center justify-between gap-2">
+          <span id="modal-industry-badge" class="px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold border"></span>
+          <button type="button" onclick="closeCaseModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Close Case Brief">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <h3 id="modal-title" class="mt-4 font-heading font-bold text-xl sm:text-2xl text-slate-900 dark:text-white"></h3>
+        <div id="modal-org" class="mt-1 font-mono text-xs text-emerald-600 dark:text-emerald-400"></div>
+        <p id="modal-desc" class="mt-4 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+        <div id="modal-tags" class="mt-5 flex flex-wrap gap-2"></div>
+      </div>
+      <div class="px-6 py-4 bg-slate-50 dark:bg-obsidian-950/80 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <button type="button" onclick="navigateCaseModal(-1)" class="px-3 py-1.5 rounded-lg text-xs font-mono font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">&larr; Previous</button>
+        <span id="modal-counter" class="font-mono text-xs text-slate-500">1 / 14</span>
+        <button type="button" onclick="navigateCaseModal(1)" class="px-3 py-1.5 rounded-lg text-xs font-mono font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">Next &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       INTERACTIVE JAVASCRIPT ENGINE
+       ========================================================================= -->
+  <script>
+    // 1. THEME TOGGLE WITH LOCALSTORAGE PERSISTENCE
+    (function initTheme() {
+      const savedTheme = localStorage.getItem('mm-portfolio-theme');
+      if (savedTheme === 'light') {
+        document.documentElement.classList.remove('dark');
+      } else {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('mm-portfolio-theme', isDark ? 'dark' : 'light');
+    }
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    if (themeToggleBtn) themeToggleBtn.addEventListener('click', toggleTheme);
+
+    // 2. MOBILE NAVIGATION
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const hamburgerOpen = document.getElementById('hamburger-open');
+    const hamburgerClose = document.getElementById('hamburger-close');
+
+    function setMobileMenu(open) {
+      if (!mobileMenu || !hamburgerOpen || !hamburgerClose || !mobileMenuBtn) return;
+      mobileMenu.classList.toggle('hidden', !open);
+      hamburgerOpen.classList.toggle('hidden', open);
+      hamburgerClose.classList.toggle('hidden', !open);
+      mobileMenuBtn.setAttribute('aria-expanded', String(open));
+    }
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => setMobileMenu(mobileMenu.classList.contains('hidden')));
+    }
+    document.querySelectorAll('.mobile-nav-link').forEach((l) => l.addEventListener('click', () => setMobileMenu(false)));
+
+    // 3. PROFILE PHOTO MULTI-FILENAME FALLBACK + LIVE GITHUB PAGES PREVIEW + MONOGRAM FALLBACK
+    const photoCandidates = [
+      './profile.jpg',
+      './profile.jpg.jpg',
+      'https://mith-888.github.io/profile.jpg',
+      './1780929758595 1 (2) 1.jpg',
+      './1780929758595%201%20(2)%201.jpg',
+      './profile.jpeg',
+      './profile.png',
+      './photo.jpg',
+    ];
+    document.querySelectorAll('.profile-photo-img').forEach((img) => {
+      let idx = 0;
+      const onErr = () => {
+        idx += 1;
+        if (idx < photoCandidates.length) {
+          img.src = photoCandidates[idx];
+        } else {
+          img.classList.add('hidden');
+          const fb = img.parentElement.querySelector('.profile-fallback');
+          if (fb) fb.classList.remove('hidden');
+        }
+      };
+      img.addEventListener('error', onErr);
+      if (img.complete && img.naturalWidth === 0) onErr();
+    });
+
+    // Optional instant local photo preview if remote/local file isn't accessible inside preview sandbox
+    function previewLocalProfilePhoto(input) {
+      try {
+        const file = input && input.files && input.files[0];
+        if (!file) return;
+        const objectUrl = URL.createObjectURL(file);
+        document.querySelectorAll('.profile-photo-img').forEach((img) => {
+          img.src = objectUrl;
+          img.classList.remove('hidden');
+          const fb = img.parentElement.querySelector('.profile-fallback');
+          if (fb) fb.classList.add('hidden');
+        });
+        showToast('Profile photo loaded in preview');
+      } catch (err) {
+        showToast('Unable to load selected image');
+      }
+    }
+
+    // 4. INTERACTIVE HERO CONSTELLATION CANVAS
+    (function initHeroCanvas() {
+      const canvas = document.getElementById('hero-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let width = 0, height = 0, nodes = [];
+      const mouse = { x: -9999, y: -9999 };
+
+      function resize() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        width = canvas.width = rect.width;
+        height = canvas.height = rect.height;
+        const count = Math.min(54, Math.max(24, Math.floor(width / 28)));
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.4,
+          vy: (Math.random() - 0.5) * 0.4,
+          r: Math.random() * 1.7 + 1.1,
+        }));
+      }
+
+      window.addEventListener('resize', resize);
+      window.addEventListener('mousemove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+      });
+
+      function draw() {
+        ctx.clearRect(0, 0, width, height);
+        const isDark = document.documentElement.classList.contains('dark');
+        const nodeColor = isDark ? 'rgba(56, 189, 248, 0.5)' : 'rgba(15, 23, 42, 0.25)';
+        const lineColor = isDark ? '16, 185, 129' : '15, 23, 42';
+
+        for (let i = 0; i < nodes.length; i++) {
+          const n = nodes[i];
+          if (!prefersReduced) {
+            n.x += n.vx;
+            n.y += n.vy;
+            if (n.x < 0 || n.x > width) n.vx *= -1;
+            if (n.y < 0 || n.y > height) n.vy *= -1;
+          }
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+          ctx.fillStyle = nodeColor;
+          ctx.fill();
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const m = nodes[j];
+            const dist = Math.hypot(n.x - m.x, n.y - m.y);
+            if (dist < 140) {
+              ctx.beginPath();
+              ctx.moveTo(n.x, n.y);
+              ctx.lineTo(m.x, m.y);
+              ctx.strokeStyle = `rgba(${lineColor}, ${(1 - dist / 140) * (isDark ? 0.18 : 0.09)})`;
+              ctx.lineWidth = 0.85;
+              ctx.stroke();
+            }
+          }
+
+          const mDist = Math.hypot(n.x - mouse.x, n.y - mouse.y);
+          if (mDist < 170) {
+            ctx.beginPath();
+            ctx.moveTo(n.x, n.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.strokeStyle = `rgba(16, 185, 129, ${(1 - mDist / 170) * 0.36})`;
+            ctx.lineWidth = 1.05;
+            ctx.stroke();
+          }
+        }
+
+        if (!prefersReduced) {
+          requestAnimationFrame(draw);
+        }
+      }
+
+      resize();
+      draw();
+    })();
+
+    // 5. 3D CURSOR TILT FOR CIRCULAR ORBITAL PORTRAIT
+    (function initPortraitTilt() {
+      const zone = document.getElementById('portrait-tilt-zone');
+      const card = document.getElementById('portrait-tilt-card');
+      if (!zone || !card || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      zone.addEventListener('mousemove', (e) => {
+        const rect = zone.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `rotateX(${(-y * 12).toFixed(2)}deg) rotateY(${(x * 12).toFixed(2)}deg)`;
+      });
+
+      zone.addEventListener('mouseleave', () => {
+        card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+      });
+    })();
+
+    // 6. SPOTLIGHT CARD CURSOR TRACKING (DELEGATED FOR DYNAMIC CARDS)
+    document.addEventListener('mousemove', (e) => {
+      const card = e.target.closest('.spotlight-card');
+      if (!card) return;
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+      card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+    });
+
+    // 7. RECRUITER LENS SWITCHER WITH SMOOTH GLIDING PILL
+    (function initRecruiterLens() {
+      const buttons = document.querySelectorAll('.lens-btn');
+      const glider = document.getElementById('lens-glider');
+
+      function positionGlider(btn) {
+        if (!glider || !btn) return;
+        glider.style.width = `${btn.offsetWidth}px`;
+        glider.style.transform = `translateX(${btn.offsetLeft - 4}px)`;
+      }
+
+      const activeInit = document.querySelector('.lens-btn[data-lens="all"]');
+      setTimeout(() => positionGlider(activeInit), 60);
+      window.addEventListener('resize', () => {
+        const current = document.querySelector('.lens-btn.text-white') || activeInit;
+        positionGlider(current);
+      });
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const lens = btn.dataset.lens;
+          positionGlider(btn);
+          buttons.forEach((b) => {
+            b.classList.remove('text-white', 'bg-emerald-600', 'sm:bg-transparent');
+            b.classList.add('text-slate-700', 'dark:text-slate-300');
+          });
+          btn.classList.add('text-white', 'bg-emerald-600', 'sm:bg-transparent');
+          btn.classList.remove('text-slate-700', 'dark:text-slate-300');
+
+          // 1. Highlight matching Cert Tags with contour-matched rounded glow; soften non-matching
+          document.querySelectorAll('.cert-lens-wrap').forEach((el) => {
+            const tags = (el.dataset.lensTags || '').split(' ');
+            if (lens === 'all') {
+              el.classList.remove('lens-highlight', 'lens-dimmed');
+            } else if (tags.includes(lens)) {
+              el.classList.add('lens-highlight');
+              el.classList.remove('lens-dimmed');
+            } else {
+              el.classList.remove('lens-highlight');
+              el.classList.add('lens-dimmed');
+            }
+          });
+
+          // 2. NEVER dim Hero KPI cards — only boost glow on matching KPIs
+          document.querySelectorAll('.kpi-kinetic-card').forEach((card) => {
+            const tags = (card.dataset.kpiLens || '').split(' ');
+            card.classList.toggle('kpi-lens-boost', lens !== 'all' && tags.includes(lens));
+          });
+        });
+      });
+    })();
+
+    // 8. IMPACT DASHBOARD VIEW SWITCHER
+    document.querySelectorAll('.impact-tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.dataset.impactTab;
+        document.querySelectorAll('.impact-tab-btn').forEach((b) => {
+          b.classList.remove('bg-white', 'dark:bg-obsidian-800', 'text-slate-900', 'dark:text-white', 'shadow-sm');
+          b.classList.add('text-slate-600', 'dark:text-slate-400');
+        });
+        btn.classList.add('bg-white', 'dark:bg-obsidian-800', 'text-slate-900', 'dark:text-white', 'shadow-sm');
+        btn.classList.remove('text-slate-600', 'dark:text-slate-400');
+
+        document.getElementById('panel-ai').classList.toggle('hidden', mode === 'ops');
+        document.getElementById('operational-impact').classList.toggle('hidden', mode === 'ai');
+      });
+    });
+
+    // 9. EXPERIENCE ACCORDION
+    function toggleExpItem(btn) {
+      const card = btn.closest('.experience-card');
+      const content = card.querySelector('.accordion-content');
+      const chevron = card.querySelector('.exp-chevron');
+      const isOpen = content.classList.toggle('open');
+      if (chevron) chevron.classList.toggle('rotate-180', isOpen);
+    }
+    function toggleAllExperience(expand) {
+      document.querySelectorAll('.experience-card').forEach((card) => {
+        const content = card.querySelector('.accordion-content');
+        const chevron = card.querySelector('.exp-chevron');
+        content.classList.toggle('open', expand);
+        if (chevron) chevron.classList.toggle('rotate-180', expand);
+      });
+    }
+
+    // 10. INFORMATION SECURITY ASSURANCE PORTFOLIO (14 ENGAGEMENTS) + CASE BRIEF MODAL
+    const engagements = [
+      { title: 'NIST CSF', category: 'retail', region: 'US', industry: 'Retail / E-Commerce', org: 'Target Corporation', description: 'Evaluated control implementation gaps, elevating security maturity across 6 domains.', tags: ['NIST', 'US', 'Cyber Maturity'], accent: 'emerald' },
+      { title: 'SOX ITGC', category: 'retail', region: 'US', industry: 'Retail / E-Commerce', org: 'Target Corporation', description: 'Structured ITGC testing via standardization, achieving zero external audit deficiencies.', tags: ['SOX', 'US', 'ITGC'], accent: 'emerald' },
+      { title: 'GLBA Regulations', category: 'retail', region: 'US', industry: 'Retail / E-Commerce', org: 'Target Corporation', description: 'Identified policy and implementation gaps, eliminating regulatory non-compliance.', tags: ['GLBA', 'US', 'Privacy'], accent: 'emerald' },
+      { title: 'Disaster Recovery', category: 'retail', region: 'US', industry: 'Retail / E-Commerce', org: 'Target Corporation', description: 'Flagged applications failing enterprise RTO/RPO targets, mitigating prolonged outage risk.', tags: ['Resilience', 'RTO/RPO', 'Infrastructure'], accent: 'emerald' },
+      { title: 'Physical Security', category: 'retail', region: 'US', industry: 'Retail / E-Commerce', org: 'Target Corporation', description: 'Assessed surveillance data usage, highlighting key privacy breach exposure and liabilities.', tags: ['Privacy', 'Physical Security'], accent: 'emerald' },
+      { title: 'Unit Relocation', category: 'retail', region: 'US', industry: 'Retail / E-Commerce', org: 'Target Corporation', description: 'Discovered critical IT governance gaps, preventing data exposure and cutover disruptions.', tags: ['IT Governance', 'Cutover Risk'], accent: 'emerald' },
+      { title: 'SWIFT Pay System', category: 'bfsi', region: 'EU', industry: 'BFSI', org: 'Société Générale / Banking', description: 'Validated ECB-mandated firewall reconfiguration within deadline, avoiding penalties.', tags: ['ECB', 'EU', 'SWIFT'], accent: 'sky' },
+      { title: 'MAS Regulations', category: 'bfsi', region: 'APAC', industry: 'BFSI', org: 'Société Générale / Banking', description: 'Uncovered 2 high-risk vulnerabilities in IT systems, hardening financial data controls.', tags: ['MAS', 'APAC', 'Banking'], accent: 'sky' },
+      { title: 'RBI Directives', category: 'bfsi', region: 'APAC', industry: 'BFSI', org: 'SFB / Co-operative Bank', description: 'Detected 3 critical flaws in legacy IT infrastructure, eliminating high regulatory exposure.', tags: ['RBI', 'APAC', 'Legacy IT'], accent: 'sky' },
+      { title: 'Policy Compliance', category: 'bfsi', region: 'EU', industry: 'BFSI', org: 'Société Générale', description: 'Verified multiple European application deployments, enforcing Group policy alignment.', tags: ['EU', 'Policy Alignment'], accent: 'sky' },
+      { title: 'CBS Interface', category: 'bfsi', region: 'APAC', industry: 'BFSI', org: 'SFB / Banking Client', description: 'Reported data validation/integration mapping defects, preventing post-cutover disruption.', tags: ['Core Banking', 'Integration'], accent: 'sky' },
+      { title: 'Revenue Leakage', category: 'bfsi', region: 'APAC', industry: 'BFSI', org: 'Banking / Financial Services', description: 'Exposed 5 IT operations vulnerabilities, securing business operations from financial frauds.', tags: ['Fraud Prevention', 'IT Ops'], accent: 'sky' },
+      { title: 'DPIA-GDPR', category: 'healthcare', region: 'EU', industry: 'Healthcare', org: 'Macroscan Management Solutions', description: 'Mapped enterprise-wide data flows across domains, pinpointing high-risk security gaps.', tags: ['GDPR', 'EU', 'Data Privacy'], accent: 'amber' },
+      { title: 'ISO 27001', category: 'healthcare', region: 'INTL', industry: 'Healthcare', org: 'Macroscan Management Solutions', description: 'Developed quantitative 60-point enterprise risk register, enabling targeted remediations.', tags: ['ISO 27001', 'INTL', 'Risk Register'], accent: 'amber' },
+    ];
+
+    let activeCategory = 'all';
+    let activeCaseIndex = 0;
+    const portfolioGrid = document.getElementById('portfolio-grid');
+    const portfolioEmpty = document.getElementById('portfolio-empty');
+    const portfolioSearch = document.getElementById('portfolio-search');
+
+    const badgeClasses = {
+      emerald: 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/25',
+      sky: 'bg-sky-500/10 text-sky-700 dark:text-sky-300 border-sky-500/25',
+      amber: 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/25',
+    };
+
+    function renderPortfolio() {
+      if (!portfolioGrid || !portfolioEmpty || !portfolioSearch) return;
+      const q = portfolioSearch.value.trim().toLowerCase();
+      const filtered = engagements.filter((item) => {
+        const matchesCat = activeCategory === 'all' || item.category === activeCategory;
+        const matchesQ =
+          !q ||
+          item.title.toLowerCase().includes(q) ||
+          item.description.toLowerCase().includes(q) ||
+          item.industry.toLowerCase().includes(q) ||
+          item.org.toLowerCase().includes(q) ||
+          item.region.toLowerCase().includes(q) ||
+          item.tags.some((t) => t.toLowerCase().includes(q));
+        return matchesCat && matchesQ;
+      });
+
+      if (filtered.length === 0) {
+        portfolioGrid.innerHTML = '';
+        portfolioEmpty.classList.remove('hidden');
+        return;
+      }
+
+      portfolioEmpty.classList.add('hidden');
+      portfolioGrid.innerHTML = filtered
+        .map((item, idx) => {
+          const origIdx = engagements.indexOf(item);
+          return `
+            <button type="button" onclick="openCaseModal(${origIdx})" class="print-card-avoid sheen-card spotlight-card text-left p-5 sm:p-6 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/50 shadow-sm flex flex-col justify-between group focus:outline-none hover:-translate-y-1" style="animation: badgePop 0.4s cubic-bezier(0.16, 1, 0.3, 1) ${idx * 0.03}s both;">
+              <div class="sheen-layer"></div>
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold border ${badgeClasses[item.accent]}">${item.industry}</span>
+                  <span class="print-hide font-mono text-[10px] text-slate-400 group-hover:text-emerald-400 transition-colors">BRIEF &rarr;</span>
+                </div>
+                <h3 class="mt-3 font-heading font-bold text-base sm:text-lg text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">${item.title}</h3>
+                <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${item.description}</p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between gap-2 font-mono text-[11px] text-slate-500 dark:text-slate-400">
+                <span class="truncate">${item.org}</span>
+                <span class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-obsidian-950 text-[10px]">${item.region}</span>
+              </div>
+            </button>
+          `;
+        })
+        .join('');
+    }
+
+    document.querySelectorAll('.portfolio-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        activeCategory = tab.dataset.filter;
+        document.querySelectorAll('.portfolio-tab').forEach((t) => {
+          t.classList.remove('bg-emerald-600', 'text-white', 'shadow-sm');
+          t.classList.add('bg-white', 'dark:bg-obsidian-900', 'text-slate-700', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-800');
+        });
+        tab.classList.add('bg-emerald-600', 'text-white', 'shadow-sm');
+        tab.classList.remove('bg-white', 'dark:bg-obsidian-900', 'text-slate-700', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-800');
+        renderPortfolio();
+      });
+    });
+
+    if (portfolioSearch) {
+      portfolioSearch.addEventListener('input', renderPortfolio);
+    }
+    function resetPortfolioFilter() {
+      if (portfolioSearch) portfolioSearch.value = '';
+      const allTab = document.querySelector('.portfolio-tab[data-filter="all"]');
+      if (allTab) allTab.click();
+    }
+    function filterByRegion(regionCode) {
+      const allTab = document.querySelector('.portfolio-tab[data-filter="all"]');
+      if (allTab) allTab.click();
+      if (portfolioSearch) portfolioSearch.value = regionCode;
+      renderPortfolio();
+      const portfolioSec = document.getElementById('portfolio');
+      if (portfolioSec) portfolioSec.scrollIntoView({ behavior: 'smooth' });
+      showToast(`Filtered portfolio by ${regionCode} regulatory mandates`);
+    }
+    renderPortfolio();
+
+    // Case Brief Modal
+    function openCaseModal(index) {
+      activeCaseIndex = index;
+      const item = engagements[index];
+      const badge = document.getElementById('modal-industry-badge');
+      badge.className = `px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold border ${badgeClasses[item.accent]}`;
+      badge.textContent = `${item.industry} • ${item.region}`;
+      document.getElementById('modal-title').textContent = item.title;
+      document.getElementById('modal-org').textContent = item.org;
+      document.getElementById('modal-desc').textContent = item.description;
+      document.getElementById('modal-tags').innerHTML = item.tags
+        .map((t) => `<span class="px-2.5 py-1 rounded-lg font-mono text-xs bg-slate-100 dark:bg-obsidian-950 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800">${t}</span>`)
+        .join('');
+      document.getElementById('modal-counter').textContent = `${index + 1} / ${engagements.length}`;
+      const modal = document.getElementById('case-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+    function closeCaseModal() {
+      const modal = document.getElementById('case-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+    function navigateCaseModal(dir) {
+      activeCaseIndex = (activeCaseIndex + dir + engagements.length) % engagements.length;
+      openCaseModal(activeCaseIndex);
+    }
+    const caseModalEl = document.getElementById('case-modal');
+    if (caseModalEl) {
+      caseModalEl.addEventListener('click', (e) => {
+        if (e.target.id === 'case-modal') closeCaseModal();
+      });
+    }
+
+    // 11. KEYBOARD NAVIGATION FOR CASE BRIEF MODAL
+    document.addEventListener('keydown', (e) => {
+      const modal = document.getElementById('case-modal');
+      if (!modal || modal.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeCaseModal();
+      if (e.key === 'ArrowLeft') navigateCaseModal(-1);
+      if (e.key === 'ArrowRight') navigateCaseModal(1);
+    });
+
+    // 12. TOAST & IFRAME-SAFE CLIPBOARD UTILITY
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      if (!toast || !toastMsg) return;
+      toastMsg.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2800);
+    }
+
+    function copyToClipboard(text, successMsg) {
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast(successMsg || 'Copied to clipboard');
+      } catch (err) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            showToast(successMsg || 'Copied to clipboard');
+          }).catch(() => {
+            showToast('Copy unavailable in this browser context');
+          });
+        }
+      }
+    }
+
+    // 13. QUICK-COMPOSE RECRUITER OUTREACH FORM
+    function buildOutreachText() {
+      const nameEl = document.getElementById('recruiter-name');
+      const roleEl = document.getElementById('company-role');
+      const msgEl = document.getElementById('inquiry-message');
+      const name = (nameEl && nameEl.value.trim()) || 'Recruiter';
+      const companyRole = (roleEl && roleEl.value.trim()) || 'Leadership Opportunity';
+      const msg = (msgEl && msgEl.value.trim()) || 'Hello Mithun, we would like to connect regarding an opportunity.';
+      return {
+        subject: `Role Inquiry: ${companyRole} (from ${name})`,
+        body: `Hi Mithun,\n\nMy name is ${name}, reaching out regarding: ${companyRole}.\n\n${msg}\n\nBest regards,\n${name}`,
+      };
+    }
+
+    function handleMailtoSubmit(e) {
+      e.preventDefault();
+      try {
+        const { subject, body } = buildOutreachText();
+        const mailtoUrl = `mailto:mith.mm888@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.location.href = mailtoUrl;
+        showToast('Opening email client...');
+      } catch (err) {
+        showToast('Unable to open email client');
+      }
+    }
+
+    function copyOutreachNote() {
+      const { subject, body } = buildOutreachText();
+      copyToClipboard(`Subject: ${subject}\n\n${body}`, 'Copied! Outreach message ready to paste.');
+    }
+
+    // 14. SCROLL REVEALS, KPI COUNTERS, SVG GAUGES & VELOCITY BARS
+    (function initScrollAnimations() {
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const revealEls = document.querySelectorAll('.reveal');
+
+      function animateCounter(el) {
+        if (el.dataset.animated) return;
+        el.dataset.animated = 'true';
+        const target = parseInt(el.dataset.target || '0', 10);
+        const suffix = el.dataset.suffix || '';
+        const useComma = el.dataset.format === 'comma';
+        const formatVal = (n) => (useComma ? n.toLocaleString('en-US') : String(n)) + suffix;
+
+        if (prefersReduced || target === 0) {
+          el.textContent = formatVal(target);
+          return;
+        }
+
+        const duration = 1200;
+        const start = performance.now();
+        function step(now) {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = formatVal(Math.round(target * eased));
+          if (progress < 1) {
+            requestAnimationFrame(step);
+          } else {
+            el.textContent = formatVal(target);
+          }
+        }
+        requestAnimationFrame(step);
+      }
+
+      function activateRevealBlock(block) {
+        block.classList.add('visible');
+        block.querySelectorAll('.kpi-counter').forEach(animateCounter);
+        block.querySelectorAll('.gauge-progress').forEach((circle) => {
+          const pct = parseFloat(circle.dataset.gaugePercent || '0');
+          const circumference = 201.06;
+          circle.style.strokeDashoffset = String(circumference * (1 - pct / 100));
+        });
+        block.querySelectorAll('.velocity-bar-fill').forEach((bar) => {
+          const targetW = bar.dataset.width || '0%';
+          requestAnimationFrame(() => {
+            bar.style.width = targetW;
+          });
+        });
+      }
+
+      if ('IntersectionObserver' in window && !prefersReduced) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                activateRevealBlock(entry.target);
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+        );
+        revealEls.forEach((el) => observer.observe(el));
+      } else {
+        revealEls.forEach(activateRevealBlock);
+      }
+    })();
+
+    // 15. READING PROGRESS BEAM, TIMELINE SPINE & NAV SCROLL-SPY
+    (function initScrollTelemetry() {
+      const progressBar = document.getElementById('reading-progress');
+      const timelineContainer = document.getElementById('timeline-container');
+      const timelineSpine = document.getElementById('timeline-spine');
+      const navLinks = Array.from(document.querySelectorAll('header nav .nav-link'));
+      const sections = navLinks
+        .map((link) => document.querySelector(link.getAttribute('href')))
+        .filter(Boolean);
+
+      function updateOnScroll() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        if (progressBar && docHeight > 0) {
+          progressBar.style.width = `${Math.min(100, Math.max(0, (scrollTop / docHeight) * 100))}%`;
+        }
+
+        if (timelineContainer && timelineSpine) {
+          const rect = timelineContainer.getBoundingClientRect();
+          const viewMid = window.innerHeight * 0.65;
+          const fillPx = Math.min(rect.height - 16, Math.max(0, viewMid - rect.top));
+          timelineSpine.style.height = `${fillPx}px`;
+        }
+
+        let activeId = sections[0] ? sections[0].id : '';
+        const offset = scrollTop + 140;
+        for (let i = 0; i < sections.length; i++) {
+          if (sections[i].offsetTop <= offset) {
+            activeId = sections[i].id;
+          }
+        }
+        navLinks.forEach((link) => {
+          const isMatch = link.getAttribute('href') === `#${activeId}`;
+          link.classList.toggle('active', isMatch);
+        });
+      }
+
+      window.addEventListener('scroll', updateOnScroll, { passive: true });
+      window.addEventListener('resize', updateOnScroll, { passive: true });
+      updateOnScroll();
+    })();
+
+    // 16. PRINT / PDF EXPORT STATE GUARD (RESTORES FULL DATASET WITHOUT ALTERING SCREEN VIEW)
+    (function initPrintExportGuard() {
+      let savedPrintState = null;
+      let beforePrintFired = false;
+
+      function prepareForPrint() {
+        if (savedPrintState) return;
+        try {
+          const panelAi = document.getElementById('panel-ai');
+          const panelOps = document.getElementById('operational-impact');
+
+          savedPrintState = {
+            category: activeCategory,
+            search: portfolioSearch ? portfolioSearch.value : '',
+            aiHidden: panelAi ? panelAi.classList.contains('hidden') : false,
+            opsHidden: panelOps ? panelOps.classList.contains('hidden') : false,
+          };
+
+          // Temporarily display all 14 portfolio engagements regardless of active filter/search
+          activeCategory = 'all';
+          if (portfolioSearch) portfolioSearch.value = '';
+          renderPortfolio();
+
+          // Ensure both Impact Dashboard panels are rendered
+          if (panelAi) panelAi.classList.remove('hidden');
+          if (panelOps) panelOps.classList.remove('hidden');
+
+          // Synchronously finalize all counters, gauges & velocity bars even if page wasn't scrolled
+          document.querySelectorAll('.reveal').forEach((el) => el.classList.add('visible'));
+          document.querySelectorAll('.kpi-counter').forEach((el) => {
+            const target = parseInt(el.dataset.target || '0', 10);
+            const suffix = el.dataset.suffix || '';
+            const useComma = el.dataset.format === 'comma';
+            el.textContent = (useComma ? target.toLocaleString('en-US') : String(target)) + suffix;
+          });
+          document.querySelectorAll('.gauge-progress').forEach((circle) => {
+            const pct = parseFloat(circle.dataset.gaugePercent || '0');
+            circle.style.strokeDashoffset = String(201.06 * (1 - pct / 100));
+          });
+          document.querySelectorAll('.velocity-bar-fill').forEach((bar) => {
+            bar.style.width = bar.dataset.width || '0%';
+          });
+        } catch (err) {
+          // Graceful fallback handled by @media print CSS
+        }
+      }
+
+      function restoreAfterPrint() {
+        if (!savedPrintState) return;
+        try {
+          activeCategory = savedPrintState.category;
+          if (portfolioSearch) portfolioSearch.value = savedPrintState.search;
+          renderPortfolio();
+
+          const panelAi = document.getElementById('panel-ai');
+          const panelOps = document.getElementById('operational-impact');
+          if (panelAi) panelAi.classList.toggle('hidden', savedPrintState.aiHidden);
+          if (panelOps) panelOps.classList.toggle('hidden', savedPrintState.opsHidden);
+        } catch (err) {
+          // Ignore restore error
+        } finally {
+          savedPrintState = null;
+        }
+      }
+
+      window.addEventListener('beforeprint', () => {
+        beforePrintFired = true;
+        prepareForPrint();
+      });
+      window.addEventListener('afterprint', restoreAfterPrint);
+
+      // Safari / mobile print media listener fallback
+      if (window.matchMedia) {
+        const printMedia = window.matchMedia('print');
+        const onMediaChange = (mql) => {
+          if (mql.matches) {
+            beforePrintFired = true;
+            prepareForPrint();
+          } else {
+            restoreAfterPrint();
+          }
+        };
+        if (printMedia.addEventListener) {
+          printMedia.addEventListener('change', onMediaChange);
+        } else if (printMedia.addListener) {
+          printMedia.addListener(onMediaChange);
+        }
+      }
+
+      // Safe Print / Save as PDF trigger — identical behavior to Ctrl+P / Cmd+P
+      window.triggerSavePdf = function triggerSavePdf(e) {
+        if (e && e.preventDefault) e.preventDefault();
+        beforePrintFired = false;
+        try {
+          prepareForPrint();
+          if (typeof window.focus === 'function') window.focus();
+          if (typeof window.print === 'function') {
+            window.print();
+          } else if (document.execCommand) {
+            document.execCommand('print', false, null);
+          }
+          // If running inside a sandboxed preview iframe that silently blocks window.print()
+          setTimeout(() => {
+            if (!beforePrintFired) {
+              restoreAfterPrint();
+              showToast('Print dialog blocked by preview sandbox — press Ctrl+P / Cmd+P or test on your live site.');
+            }
+          }, 250);
+        } catch (err) {
+          restoreAfterPrint();
+          showToast('Press Ctrl+P / Cmd+P to save as PDF');
+        }
+      };
+
+      // Bind direct click listeners to all Save PDF buttons (works even under strict CSP)
+      document.querySelectorAll('.save-pdf-btn').forEach((btn) => {
+        btn.addEventListener('click', window.triggerSavePdf);
+      });
+    })();
+  </script>
+</body>
+</html>
